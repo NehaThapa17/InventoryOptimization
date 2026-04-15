@@ -1,0 +1,5 @@
+,0
+warehouse_capacity_units,20000
+warehouse_capacity_m3,5000
+total_budget,1500000
+optimization_method,SLSQP

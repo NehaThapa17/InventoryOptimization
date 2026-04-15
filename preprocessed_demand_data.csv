@@ -1,0 +1,1001 @@
+Product_ID,mu,sigma,n_weeks,Product_Name,Category,Sub_Category,Price,Price_Tier,Supplier
+PRD-0001,2.817073170731707,1.6786829698005707,82,Lenovo Smartphones V19,Electronics,Smartphones,3992.89,Premium,PrimeLine
+PRD-0002,2.7710843373493974,1.6403844076909508,83,OnePlus Laptops V3,Electronics,Laptops,2323.28,Mid-Range,MegaSource
+PRD-0003,2.388235294117647,1.6116696285519063,85,Dell Tablets V16,Electronics,Tablets,4851.05,Luxury,Al Futtaim Trading
+PRD-0004,2.6265060240963853,1.6132896506562258,83,Xiaomi Headphones V19,Electronics,Headphones,2595.46,Mid-Range,PrimeLine
+PRD-0005,2.3048780487804876,1.4881343394011135,82,Dell Cameras V15,Electronics,Cameras,2279.97,Mid-Range,PrimeLine
+PRD-0006,2.6463414634146343,1.5664062133345684,82,Xiaomi Smart Watches V4,Electronics,Smart Watches,2501.13,Mid-Range,GCC Distributors
+PRD-0007,2.6103896103896105,1.258192564918801,77,JBL Speakers V18,Electronics,Speakers,3789.04,Premium,Falcon Traders
+PRD-0008,2.367088607594937,1.369795185793261,79,Xiaomi Chargers & Cables V15,Electronics,Chargers & Cables,4700.52,Luxury,Atlas Logistics
+PRD-0009,2.8705882352941177,1.90105381360994,85,Tommy Hilfiger Men's Clothing V13,Fashion,Men's Clothing,1056.04,Mid-Range,Orient Wholesale
+PRD-0010,2.966292134831461,1.7152354609250327,89,Zara Women's Clothing V12,Fashion,Women's Clothing,60.8,Budget,Atlas Logistics
+PRD-0011,2.7586206896551726,1.6492811488460826,87,Ralph Lauren Shoes V5,Fashion,Shoes,57.74,Budget,Falcon Traders
+PRD-0012,2.989247311827957,1.7784618638631307,93,Tommy Hilfiger Bags V8,Fashion,Bags,1312.62,Premium,GCC Distributors
+PRD-0013,3.148936170212766,2.010496364157506,94,Zara Accessories V3,Fashion,Accessories,155.21,Budget,NovaTrade
+PRD-0014,2.857142857142857,1.677110137319077,91,Nike Jewellery V5,Fashion,Jewellery,265.6,Budget,Falcon Traders
+PRD-0015,2.924731182795699,1.7951417477021563,93,KitchenAid Kitchen Appliances V19,Home Essentials,Kitchen Appliances,2317.48,Premium,PrimeLine
+PRD-0016,2.727272727272727,1.4441898872766061,88,IKEA Bedding V5,Home Essentials,Bedding,956.78,Mid-Range,PrimeLine
+PRD-0017,2.8902439024390243,1.6924385034397331,82,KitchenAid Furniture V10,Home Essentials,Furniture,1242.94,Mid-Range,Orient Wholesale
+PRD-0018,2.575,1.901198822329037,80,Bosch Home Decor V11,Home Essentials,Home Decor,2616.95,Luxury,Falcon Traders
+PRD-0019,2.5925925925925926,1.3763881881375053,81,KitchenAid Cleaning Supplies V13,Home Essentials,Cleaning Supplies,2690.35,Luxury,Orient Wholesale
+PRD-0020,2.640449438202247,1.5612290540936877,89,Tefal Storage V5,Home Essentials,Storage,40.72,Budget,NovaTrade
+PRD-0021,2.630952380952381,1.5112411073194425,84,MAC Skincare V9,Beauty,Skincare,145.66,Mid-Range,Gulf Supply Co
+PRD-0022,2.27027027027027,1.295908178902013,74,L'Oreal Haircare V7,Beauty,Haircare,46.47,Budget,GCC Distributors
+PRD-0023,2.3488372093023258,1.547426264406692,86,MAC Makeup V1,Beauty,Makeup,160.93,Mid-Range,NovaTrade
+PRD-0024,2.3956043956043955,1.4520416345356313,91,MAC Fragrances V6,Beauty,Fragrances,345.14,Premium,PrimeLine
+PRD-0025,2.7674418604651163,1.620997649268181,86,Clinique Personal Care V2,Beauty,Personal Care,54.21,Budget,MegaSource
+PRD-0026,2.240506329113924,1.3701505613825309,79,KDD Beverages V6,Groceries,Beverages,109.48,Mid-Range,Al Futtaim Trading
+PRD-0027,2.4177215189873418,1.3738173929406996,79,Al Ain Snacks V7,Groceries,Snacks,68.56,Mid-Range,Gulf Supply Co
+PRD-0028,2.662921348314607,1.738231992471864,89,Almarai Pantry Staples V8,Groceries,Pantry Staples,139.73,Premium,NovaTrade
+PRD-0029,2.4375,1.3201817097791662,80,Nestle Fresh Produce V7,Groceries,Fresh Produce,71.51,Mid-Range,Falcon Traders
+PRD-0030,2.5294117647058822,1.4358358714908688,85,Al Rawabi Dairy V1,Groceries,Dairy,113.26,Mid-Range,Direct Import
+PRD-0031,2.345679012345679,1.441878062000741,81,Dell Smartphones V1,Electronics,Smartphones,4419.05,Luxury,Atlas Logistics
+PRD-0032,2.6202531645569622,1.3802990893685514,79,LG Laptops V3,Electronics,Laptops,466.49,Budget,Orient Wholesale
+PRD-0033,2.5454545454545454,1.4649003428063179,77,Sony Tablets V4,Electronics,Tablets,4869.64,Luxury,NovaTrade
+PRD-0034,2.3636363636363638,1.4237865830470473,88,LG Headphones V8,Electronics,Headphones,1224.38,Budget,PrimeLine
+PRD-0035,2.216867469879518,1.2102024903244182,83,Sony Cameras V14,Electronics,Cameras,3305.18,Premium,MegaSource
+PRD-0036,2.395348837209302,1.382913121063791,86,HP Smart Watches V2,Electronics,Smart Watches,1995.83,Mid-Range,Direct Import
+PRD-0037,2.4216867469879517,1.3170595661077271,83,Samsung Speakers V3,Electronics,Speakers,2905.67,Mid-Range,NovaTrade
+PRD-0038,2.546511627906977,1.4685485170473682,86,Samsung Chargers & Cables V6,Electronics,Chargers & Cables,4973.03,Luxury,Al Futtaim Trading
+PRD-0039,3.336842105263158,1.9439514830419644,95,Mango Men's Clothing V1,Fashion,Men's Clothing,1907.55,Luxury,Gulf Supply Co
+PRD-0040,3.4,2.2375749312668183,90,Puma Women's Clothing V18,Fashion,Women's Clothing,406.09,Budget,Orient Wholesale
+PRD-0041,2.946236559139785,1.6899034664856467,93,Aldo Shoes V10,Fashion,Shoes,1874.22,Luxury,GCC Distributors
+PRD-0042,3.3,1.916516033813745,90,Aldo Bags V16,Fashion,Bags,1489.31,Premium,PrimeLine
+PRD-0043,2.954022988505747,1.6837668593587074,87,Aldo Accessories V13,Fashion,Accessories,1624.44,Premium,Gulf Supply Co
+PRD-0044,3.0952380952380953,1.9977037879914439,84,Zara Jewellery V19,Fashion,Jewellery,169.75,Budget,PrimeLine
+PRD-0045,2.5795454545454546,1.5515775502571119,88,KitchenAid Kitchen Appliances V17,Home Essentials,Kitchen Appliances,1139.24,Mid-Range,Gulf Supply Co
+PRD-0046,2.4375,1.5413601588339132,80,Philips Bedding V5,Home Essentials,Bedding,2471.35,Premium,NovaTrade
+PRD-0047,2.9186046511627906,1.7571040096374475,86,Crate&Barrel Furniture V15,Home Essentials,Furniture,2314.58,Premium,Al Futtaim Trading
+PRD-0048,2.5365853658536586,1.611648354495679,82,KitchenAid Home Decor V10,Home Essentials,Home Decor,432.29,Budget,Al Futtaim Trading
+PRD-0049,3.1744186046511627,1.929290393566665,86,IKEA Cleaning Supplies V9,Home Essentials,Cleaning Supplies,1208.49,Mid-Range,Direct Import
+PRD-0050,2.4390243902439024,1.4748723399504309,82,IKEA Storage V16,Home Essentials,Storage,536.42,Budget,Orient Wholesale
+PRD-0051,2.1627906976744184,1.1152469008227734,86,Estee Lauder Skincare V3,Beauty,Skincare,468.29,Luxury,Falcon Traders
+PRD-0052,2.4625,1.492120655521165,80,MAC Haircare V5,Beauty,Haircare,382.56,Premium,NovaTrade
+PRD-0053,2.4074074074074074,1.6107279237799426,81,Clinique Makeup V5,Beauty,Makeup,100.04,Budget,PrimeLine
+PRD-0054,2.8625,1.7411166938985314,80,Nivea Fragrances V19,Beauty,Fragrances,323.02,Premium,Falcon Traders
+PRD-0055,2.5238095238095237,1.2751205043567826,84,L'Oreal Personal Care V12,Beauty,Personal Care,276.6,Mid-Range,GCC Distributors
+PRD-0056,2.432098765432099,1.5242889457460016,81,Nestle Beverages V12,Groceries,Beverages,130.44,Premium,Al Futtaim Trading
+PRD-0057,2.1927710843373496,1.3201795085379273,83,Almarai Snacks V8,Groceries,Snacks,192.43,Luxury,Falcon Traders
+PRD-0058,2.1392405063291138,1.2783621052676566,79,Nadec Pantry Staples V7,Groceries,Pantry Staples,9.54,Budget,Gulf Supply Co
+PRD-0059,2.5842696629213484,1.5061162333212363,89,Nadec Fresh Produce V5,Groceries,Fresh Produce,140.86,Premium,Orient Wholesale
+PRD-0060,2.5526315789473686,1.500175428338124,76,Al Rawabi Dairy V4,Groceries,Dairy,162.33,Premium,GCC Distributors
+PRD-0061,2.9012345679012346,1.894762110870418,81,Samsung Smartphones V13,Electronics,Smartphones,3893.24,Premium,PrimeLine
+PRD-0062,2.8313253012048194,1.751788473618679,83,Bose Laptops V16,Electronics,Laptops,1229.27,Budget,Orient Wholesale
+PRD-0063,2.4794520547945207,1.375475564639129,73,HP Tablets V19,Electronics,Tablets,1523.29,Mid-Range,Falcon Traders
+PRD-0064,2.5714285714285716,1.607855072634199,84,Dell Headphones V4,Electronics,Headphones,503.94,Budget,Direct Import
+PRD-0065,2.926829268292683,1.6907919672933323,82,Lenovo Cameras V5,Electronics,Cameras,3917.42,Premium,Al Futtaim Trading
+PRD-0066,2.2954545454545454,1.3144562348410214,88,Lenovo Smart Watches V9,Electronics,Smart Watches,2752.28,Mid-Range,Falcon Traders
+PRD-0067,2.2790697674418605,1.342965662832013,86,Huawei Speakers V9,Electronics,Speakers,3110.18,Premium,GCC Distributors
+PRD-0068,2.623529411764706,1.4958392340106612,85,OnePlus Chargers & Cables V6,Electronics,Chargers & Cables,3545.9,Premium,Al Futtaim Trading
+PRD-0069,3.2795698924731185,1.9413441746122904,93,Ralph Lauren Men's Clothing V7,Fashion,Men's Clothing,767.31,Mid-Range,Falcon Traders
+PRD-0070,3.4545454545454546,2.2381698748564043,88,Aldo Women's Clothing V13,Fashion,Women's Clothing,680.6,Mid-Range,GCC Distributors
+PRD-0071,3.4545454545454546,2.010941855781868,88,Aldo Shoes V13,Fashion,Shoes,1489.72,Premium,Orient Wholesale
+PRD-0072,2.9555555555555557,1.971203425909437,90,Zara Bags V12,Fashion,Bags,193.3,Budget,Direct Import
+PRD-0073,2.752688172043011,1.6723838360808996,93,Levi's Accessories V15,Fashion,Accessories,1851.55,Luxury,Orient Wholesale
+PRD-0074,3.0,1.9303667499917425,96,Zara Jewellery V3,Fashion,Jewellery,1400.62,Premium,PrimeLine
+PRD-0075,3.2531645569620253,1.690610225366066,79,IKEA Kitchen Appliances V4,Home Essentials,Kitchen Appliances,2747.46,Luxury,Falcon Traders
+PRD-0076,2.8313253012048194,1.6216468376497268,83,Crate&Barrel Bedding V5,Home Essentials,Bedding,1072.99,Mid-Range,Orient Wholesale
+PRD-0077,2.6818181818181817,1.7717155433540042,88,Dyson Furniture V13,Home Essentials,Furniture,2958.91,Luxury,Al Futtaim Trading
+PRD-0078,2.8777777777777778,1.9362176598892273,90,Bosch Home Decor V2,Home Essentials,Home Decor,2822.78,Luxury,Falcon Traders
+PRD-0079,2.8846153846153846,1.7653281894264352,78,Crate&Barrel Cleaning Supplies V17,Home Essentials,Cleaning Supplies,2632.45,Luxury,Direct Import
+PRD-0080,3.3260869565217392,1.9335595805912293,92,Philips Storage V2,Home Essentials,Storage,1155.05,Mid-Range,Orient Wholesale
+PRD-0081,2.3625,1.4341561272986825,80,MAC Skincare V5,Beauty,Skincare,79.92,Budget,Falcon Traders
+PRD-0082,2.5764705882352943,1.82167159360791,85,MAC Haircare V1,Beauty,Haircare,134.96,Budget,Al Futtaim Trading
+PRD-0083,2.528735632183908,1.4693700632534175,87,Clinique Makeup V2,Beauty,Makeup,125.89,Budget,MegaSource
+PRD-0084,2.607142857142857,1.7076571503675368,84,Nivea Fragrances V12,Beauty,Fragrances,418.22,Premium,Direct Import
+PRD-0085,2.763157894736842,1.6802255487692248,76,The Ordinary Personal Care V11,Beauty,Personal Care,301.13,Mid-Range,Al Futtaim Trading
+PRD-0086,2.5,1.532774474722699,84,Americana Beverages V15,Groceries,Beverages,31.59,Budget,Al Futtaim Trading
+PRD-0087,2.5952380952380953,1.658269148580434,84,Americana Snacks V10,Groceries,Snacks,146.65,Premium,Al Futtaim Trading
+PRD-0088,2.3417721518987342,1.3764137342864935,79,Almarai Pantry Staples V10,Groceries,Pantry Staples,190.16,Luxury,NovaTrade
+PRD-0089,2.8214285714285716,1.8311936609086847,84,Al Ain Fresh Produce V11,Groceries,Fresh Produce,17.92,Budget,Al Futtaim Trading
+PRD-0090,2.5232558139534884,1.4850370895431337,86,Americana Dairy V11,Groceries,Dairy,30.13,Budget,MegaSource
+PRD-0091,2.4216867469879517,1.4989466376849754,83,JBL Smartphones V18,Electronics,Smartphones,941.33,Budget,Falcon Traders
+PRD-0092,2.574712643678161,1.667975962601087,87,Sony Laptops V10,Electronics,Laptops,252.3,Budget,MegaSource
+PRD-0093,2.6470588235294117,1.7092596723292168,85,Dell Tablets V14,Electronics,Tablets,2766.14,Mid-Range,Falcon Traders
+PRD-0094,2.548780487804878,1.5488142738634658,82,OnePlus Headphones V15,Electronics,Headphones,244.6,Budget,Atlas Logistics
+PRD-0095,2.5675675675675675,1.2722655994901606,74,OnePlus Cameras V15,Electronics,Cameras,4608.32,Luxury,Atlas Logistics
+PRD-0096,2.45679012345679,1.313862461561801,81,HP Smart Watches V2,Electronics,Smart Watches,1218.78,Budget,Falcon Traders
+PRD-0097,2.4941176470588236,1.5707408732048391,85,OnePlus Speakers V13,Electronics,Speakers,1299.56,Mid-Range,GCC Distributors
+PRD-0098,2.8461538461538463,1.59607410462439,78,Huawei Chargers & Cables V5,Electronics,Chargers & Cables,1803.03,Mid-Range,Falcon Traders
+PRD-0099,3.369047619047619,2.3785171137403465,84,Tommy Hilfiger Men's Clothing V13,Fashion,Men's Clothing,664.5,Mid-Range,Gulf Supply Co
+PRD-0100,3.5384615384615383,2.0456332478270354,91,Mango Women's Clothing V18,Fashion,Women's Clothing,1367.83,Premium,Gulf Supply Co
+PRD-0101,3.1443298969072164,1.825683038399884,97,Levi's Shoes V2,Fashion,Shoes,1186.08,Mid-Range,Atlas Logistics
+PRD-0102,3.0510204081632653,1.701257563847487,98,Levi's Bags V6,Fashion,Bags,1223.38,Premium,MegaSource
+PRD-0103,3.2967032967032965,1.9578588389389142,91,Tommy Hilfiger Accessories V9,Fashion,Accessories,990.99,Mid-Range,PrimeLine
+PRD-0104,3.0,1.955050439815357,91,Nike Jewellery V6,Fashion,Jewellery,1063.29,Mid-Range,GCC Distributors
+PRD-0105,2.8607594936708862,1.9330736599386116,79,Dyson Kitchen Appliances V2,Home Essentials,Kitchen Appliances,2909.02,Luxury,Atlas Logistics
+PRD-0106,2.7738095238095237,1.442481049351959,84,Philips Bedding V4,Home Essentials,Bedding,854.34,Mid-Range,Al Futtaim Trading
+PRD-0107,2.4642857142857144,1.4598764477465298,84,Dyson Furniture V6,Home Essentials,Furniture,1532.68,Mid-Range,Direct Import
+PRD-0108,2.6741573033707864,1.8511377392079496,89,Black+Decker Home Decor V18,Home Essentials,Home Decor,480.0,Budget,Atlas Logistics
+PRD-0109,2.8433734939759034,1.7771032040445618,83,Philips Cleaning Supplies V17,Home Essentials,Cleaning Supplies,1654.84,Mid-Range,Orient Wholesale
+PRD-0110,2.988095238095238,1.9480855453560666,84,Tefal Storage V17,Home Essentials,Storage,1430.04,Mid-Range,Direct Import
+PRD-0111,2.383720930232558,1.5428667332268031,86,Maybelline Skincare V8,Beauty,Skincare,75.28,Budget,Orient Wholesale
+PRD-0112,2.7752808988764044,1.987190850677751,89,Dove Haircare V5,Beauty,Haircare,112.79,Budget,Al Futtaim Trading
+PRD-0113,2.9879518072289155,1.320513350876944,83,Clinique Makeup V14,Beauty,Makeup,168.36,Mid-Range,Al Futtaim Trading
+PRD-0114,2.3625,1.398405511532168,80,Nivea Fragrances V17,Beauty,Fragrances,276.79,Mid-Range,NovaTrade
+PRD-0115,2.090909090909091,1.1491623743751036,77,Olay Personal Care V3,Beauty,Personal Care,272.95,Mid-Range,PrimeLine
+PRD-0116,2.4444444444444446,1.6278820596099708,81,Nestle Beverages V15,Groceries,Beverages,70.31,Mid-Range,NovaTrade
+PRD-0117,2.4578313253012047,1.6476236014871508,83,Al Ain Snacks V4,Groceries,Snacks,149.58,Premium,MegaSource
+PRD-0118,2.552941176470588,1.5392165783508274,85,Nadec Pantry Staples V6,Groceries,Pantry Staples,153.68,Premium,Gulf Supply Co
+PRD-0119,2.9324324324324325,1.8456248233383648,74,Lacnor Fresh Produce V4,Groceries,Fresh Produce,29.86,Budget,GCC Distributors
+PRD-0120,2.382716049382716,1.2203268131382663,81,Nestle Dairy V5,Groceries,Dairy,130.02,Premium,Gulf Supply Co
+PRD-0121,2.3411764705882354,1.4272262574364185,85,OnePlus Smartphones V11,Electronics,Smartphones,4797.42,Luxury,Falcon Traders
+PRD-0122,2.392405063291139,1.3906069650537805,79,JBL Laptops V11,Electronics,Laptops,2554.15,Mid-Range,Gulf Supply Co
+PRD-0123,2.738095238095238,1.8243272245257225,84,LG Tablets V19,Electronics,Tablets,3960.92,Premium,Atlas Logistics
+PRD-0124,2.518987341772152,1.3383951305495474,79,Bose Headphones V5,Electronics,Headphones,4631.56,Luxury,Direct Import
+PRD-0125,2.6588235294117646,1.8031252048046138,85,Huawei Cameras V19,Electronics,Cameras,4202.55,Premium,Atlas Logistics
+PRD-0126,2.2266666666666666,1.3210697276166858,75,Dell Smart Watches V9,Electronics,Smart Watches,1927.56,Mid-Range,Al Futtaim Trading
+PRD-0127,2.6790123456790123,1.6033337183336722,81,LG Speakers V17,Electronics,Speakers,2710.11,Mid-Range,Al Futtaim Trading
+PRD-0128,2.4216867469879517,1.4907886432102486,83,HP Chargers & Cables V1,Electronics,Chargers & Cables,923.12,Budget,NovaTrade
+PRD-0129,3.077777777777778,1.8373636326546112,90,Levi's Men's Clothing V8,Fashion,Men's Clothing,463.59,Budget,NovaTrade
+PRD-0130,3.431578947368421,2.161818735777952,95,Tommy Hilfiger Women's Clothing V19,Fashion,Women's Clothing,1202.91,Mid-Range,Atlas Logistics
+PRD-0131,2.9310344827586206,1.8788486296707665,87,Nike Shoes V14,Fashion,Shoes,718.29,Mid-Range,Al Futtaim Trading
+PRD-0132,3.221052631578947,2.0115567559248313,95,H&M Bags V6,Fashion,Bags,1063.05,Mid-Range,Al Futtaim Trading
+PRD-0133,2.8526315789473684,1.856377283350854,95,Adidas Accessories V14,Fashion,Accessories,388.4,Budget,GCC Distributors
+PRD-0134,3.2842105263157895,2.024652099848251,95,Zara Jewellery V7,Fashion,Jewellery,80.01,Budget,Atlas Logistics
+PRD-0135,3.1358024691358026,2.1549540970734915,81,IKEA Kitchen Appliances V5,Home Essentials,Kitchen Appliances,1664.13,Mid-Range,Al Futtaim Trading
+PRD-0136,2.6904761904761907,1.5365129546044318,84,Tefal Bedding V14,Home Essentials,Bedding,1965.18,Premium,Atlas Logistics
+PRD-0137,2.8,1.8675225432208848,90,Black+Decker Furniture V10,Home Essentials,Furniture,2494.06,Premium,PrimeLine
+PRD-0138,2.9873417721518987,1.8151334688940601,79,IKEA Home Decor V19,Home Essentials,Home Decor,639.5,Budget,Gulf Supply Co
+PRD-0139,2.642857142857143,1.533896975403884,84,Bosch Cleaning Supplies V2,Home Essentials,Cleaning Supplies,1275.85,Mid-Range,Al Futtaim Trading
+PRD-0140,2.5517241379310347,1.6121531225218952,87,KitchenAid Storage V6,Home Essentials,Storage,122.0,Budget,Orient Wholesale
+PRD-0141,2.1785714285714284,1.290938897004945,84,Maybelline Skincare V17,Beauty,Skincare,432.62,Luxury,GCC Distributors
+PRD-0142,2.6931818181818183,1.511320915322391,88,MAC Haircare V13,Beauty,Haircare,263.54,Mid-Range,Orient Wholesale
+PRD-0143,2.275,1.4050091220029117,80,Olay Makeup V11,Beauty,Makeup,120.74,Budget,MegaSource
+PRD-0144,2.5324675324675323,1.6668944934282621,77,Maybelline Fragrances V6,Beauty,Fragrances,271.89,Mid-Range,GCC Distributors
+PRD-0145,2.6,1.619501407880395,80,L'Oreal Personal Care V6,Beauty,Personal Care,211.55,Mid-Range,Atlas Logistics
+PRD-0146,2.404494382022472,1.379386401164692,89,Nadec Beverages V17,Groceries,Beverages,122.1,Premium,Falcon Traders
+PRD-0147,2.4,1.544575762374344,85,Lacnor Snacks V1,Groceries,Snacks,79.71,Mid-Range,Al Futtaim Trading
+PRD-0148,2.460674157303371,1.5378274209777016,89,Lacnor Pantry Staples V8,Groceries,Pantry Staples,122.61,Premium,Gulf Supply Co
+PRD-0149,2.447058823529412,1.5469315430488682,85,Almarai Fresh Produce V5,Groceries,Fresh Produce,145.7,Premium,Atlas Logistics
+PRD-0150,2.2771084337349397,1.3642942695593185,83,Almarai Dairy V11,Groceries,Dairy,57.63,Mid-Range,NovaTrade
+PRD-0151,2.3333333333333335,1.244989959798873,81,OnePlus Smartphones V8,Electronics,Smartphones,3004.37,Mid-Range,NovaTrade
+PRD-0152,2.6625,1.6299704897538345,80,Samsung Laptops V7,Electronics,Laptops,2502.68,Mid-Range,Al Futtaim Trading
+PRD-0153,2.4133333333333336,1.5254005529194117,75,Sony Tablets V19,Electronics,Tablets,434.94,Budget,Direct Import
+PRD-0154,2.74025974025974,1.6733404772191263,77,Xiaomi Headphones V17,Electronics,Headphones,4046.78,Premium,Atlas Logistics
+PRD-0155,2.5925925925925926,1.5951314818673865,81,Sony Cameras V8,Electronics,Cameras,3674.51,Premium,Orient Wholesale
+PRD-0156,2.6296296296296298,1.6312912404322875,81,Apple Smart Watches V9,Electronics,Smart Watches,2472.65,Mid-Range,Falcon Traders
+PRD-0157,2.364705882352941,1.6024316256383415,85,Huawei Speakers V14,Electronics,Speakers,2961.91,Mid-Range,Direct Import
+PRD-0158,2.611764705882353,1.5282585611380934,85,Lenovo Chargers & Cables V18,Electronics,Chargers & Cables,1521.88,Mid-Range,Gulf Supply Co
+PRD-0159,3.4361702127659575,1.8290282433035596,94,Tommy Hilfiger Men's Clothing V2,Fashion,Men's Clothing,926.63,Mid-Range,Al Futtaim Trading
+PRD-0160,3.2653061224489797,1.9240797527684963,98,Puma Women's Clothing V7,Fashion,Women's Clothing,1074.62,Mid-Range,Atlas Logistics
+PRD-0161,3.1333333333333333,2.152604902244846,90,Zara Shoes V2,Fashion,Shoes,1090.65,Mid-Range,PrimeLine
+PRD-0162,3.340909090909091,2.0504351298018673,88,Nike Bags V13,Fashion,Bags,1744.09,Luxury,GCC Distributors
+PRD-0163,3.1868131868131866,1.8673337374275891,91,Nike Accessories V16,Fashion,Accessories,167.96,Budget,Atlas Logistics
+PRD-0164,3.4,2.028520055858772,95,Mango Jewellery V1,Fashion,Jewellery,1543.5,Premium,NovaTrade
+PRD-0165,2.857142857142857,1.722255908259233,77,Tefal Kitchen Appliances V16,Home Essentials,Kitchen Appliances,1412.59,Mid-Range,NovaTrade
+PRD-0166,2.561797752808989,1.4612810085346297,89,Bosch Bedding V4,Home Essentials,Bedding,2963.41,Luxury,Falcon Traders
+PRD-0167,2.2409638554216866,1.3214031847723156,83,Bosch Furniture V11,Home Essentials,Furniture,2363.31,Premium,GCC Distributors
+PRD-0168,3.108695652173913,2.0351662282683898,92,IKEA Home Decor V19,Home Essentials,Home Decor,2235.19,Premium,Falcon Traders
+PRD-0169,2.524390243902439,1.3446336850845801,82,Tefal Cleaning Supplies V17,Home Essentials,Cleaning Supplies,546.05,Budget,Orient Wholesale
+PRD-0170,2.533333333333333,1.601965085397138,90,Tefal Storage V3,Home Essentials,Storage,1799.88,Mid-Range,GCC Distributors
+PRD-0171,2.4594594594594597,1.3768058048836618,74,Maybelline Skincare V15,Beauty,Skincare,352.57,Premium,Orient Wholesale
+PRD-0172,2.7560975609756095,1.6447520403741607,82,The Ordinary Haircare V9,Beauty,Haircare,449.04,Luxury,Atlas Logistics
+PRD-0173,2.4375,1.5248469522703256,80,MAC Makeup V5,Beauty,Makeup,147.39,Mid-Range,GCC Distributors
+PRD-0174,2.4125,1.8939861520887102,80,Estee Lauder Fragrances V5,Beauty,Fragrances,137.53,Mid-Range,Falcon Traders
+PRD-0175,2.3037974683544302,1.3620726135595318,79,Maybelline Personal Care V3,Beauty,Personal Care,54.31,Budget,Atlas Logistics
+PRD-0176,2.345679012345679,1.501336852834504,81,Al Rawabi Beverages V19,Groceries,Beverages,137.21,Premium,Atlas Logistics
+PRD-0177,2.4719101123595504,1.4700795250632581,89,Al Ain Snacks V10,Groceries,Snacks,170.86,Luxury,Gulf Supply Co
+PRD-0178,2.4823529411764707,1.4109416368230858,85,Americana Pantry Staples V11,Groceries,Pantry Staples,141.3,Premium,Falcon Traders
+PRD-0179,2.4404761904761907,1.531604328377073,84,Almarai Fresh Produce V2,Groceries,Fresh Produce,10.7,Budget,PrimeLine
+PRD-0180,2.6588235294117646,1.8097154549849004,85,Nadec Dairy V9,Groceries,Dairy,60.97,Mid-Range,NovaTrade
+PRD-0181,2.616279069767442,1.6954513863737797,86,JBL Smartphones V9,Electronics,Smartphones,1336.03,Mid-Range,GCC Distributors
+PRD-0182,2.5324675324675323,1.4742028674258931,77,Xiaomi Laptops V4,Electronics,Laptops,3181.48,Premium,Gulf Supply Co
+PRD-0183,2.3780487804878048,1.2827463198340803,82,LG Tablets V1,Electronics,Tablets,385.79,Budget,MegaSource
+PRD-0184,2.477272727272727,1.4619878824542465,88,Huawei Headphones V15,Electronics,Headphones,419.74,Budget,Gulf Supply Co
+PRD-0185,2.3205128205128207,1.2220229103171483,78,OnePlus Cameras V15,Electronics,Cameras,693.93,Budget,Al Futtaim Trading
+PRD-0186,2.781609195402299,1.6595410359936933,87,OnePlus Smart Watches V2,Electronics,Smart Watches,3432.31,Premium,Gulf Supply Co
+PRD-0187,2.259259259259259,1.5229722402080885,81,Samsung Speakers V2,Electronics,Speakers,555.86,Budget,Gulf Supply Co
+PRD-0188,2.4155844155844157,1.2391704499238423,77,HP Chargers & Cables V12,Electronics,Chargers & Cables,700.11,Budget,Atlas Logistics
+PRD-0189,3.120879120879121,2.03215903158939,91,Puma Men's Clothing V1,Fashion,Men's Clothing,1821.76,Luxury,Falcon Traders
+PRD-0190,3.2435897435897436,1.9013726923510068,78,Levi's Women's Clothing V12,Fashion,Women's Clothing,483.01,Budget,GCC Distributors
+PRD-0191,3.340659340659341,2.4185384944896886,91,Ralph Lauren Shoes V12,Fashion,Shoes,343.71,Budget,Direct Import
+PRD-0192,2.74468085106383,1.728546970212706,94,Ralph Lauren Bags V14,Fashion,Bags,1844.07,Luxury,PrimeLine
+PRD-0193,3.1595744680851063,1.9745868847337702,94,Zara Accessories V2,Fashion,Accessories,1226.39,Premium,Atlas Logistics
+PRD-0194,2.8842105263157896,1.405635752996054,95,Ralph Lauren Jewellery V18,Fashion,Jewellery,641.41,Mid-Range,GCC Distributors
+PRD-0195,2.721518987341772,1.5602161985357414,79,Black+Decker Kitchen Appliances V6,Home Essentials,Kitchen Appliances,2924.61,Luxury,Orient Wholesale
+PRD-0196,2.6382978723404253,1.4282184091715453,94,Crate&Barrel Bedding V17,Home Essentials,Bedding,2178.37,Premium,Orient Wholesale
+PRD-0197,2.872093023255814,1.5013445866007777,86,Black+Decker Furniture V8,Home Essentials,Furniture,444.64,Budget,GCC Distributors
+PRD-0198,2.7191011235955056,1.588229174304628,89,Dyson Home Decor V13,Home Essentials,Home Decor,235.8,Budget,NovaTrade
+PRD-0199,2.85,1.8218088104332328,80,Bosch Cleaning Supplies V18,Home Essentials,Cleaning Supplies,254.16,Budget,GCC Distributors
+PRD-0200,2.481012658227848,1.5759470859728866,79,Philips Storage V3,Home Essentials,Storage,519.1,Budget,MegaSource
+PRD-0201,2.3636363636363638,1.3756251297528903,77,The Ordinary Skincare V8,Beauty,Skincare,469.06,Luxury,GCC Distributors
+PRD-0202,2.475609756097561,1.5573450798334394,82,Clinique Haircare V11,Beauty,Haircare,179.63,Mid-Range,Gulf Supply Co
+PRD-0203,2.4285714285714284,1.5852156881538297,84,Clinique Makeup V10,Beauty,Makeup,304.78,Mid-Range,GCC Distributors
+PRD-0204,2.329113924050633,1.5584469503680027,79,Nivea Fragrances V13,Beauty,Fragrances,302.74,Mid-Range,Al Futtaim Trading
+PRD-0205,2.1125,1.113709163680457,80,MAC Personal Care V19,Beauty,Personal Care,488.29,Luxury,GCC Distributors
+PRD-0206,2.6588235294117646,1.5702057885791258,85,KDD Beverages V9,Groceries,Beverages,145.24,Premium,Al Futtaim Trading
+PRD-0207,2.814814814814815,1.7685524526509744,81,Al Ain Snacks V7,Groceries,Snacks,43.91,Budget,NovaTrade
+PRD-0208,2.5121951219512195,1.5495431619803655,82,KDD Pantry Staples V4,Groceries,Pantry Staples,192.35,Luxury,Gulf Supply Co
+PRD-0209,2.45,1.4399367074698066,80,Al Ain Fresh Produce V2,Groceries,Fresh Produce,12.82,Budget,Gulf Supply Co
+PRD-0210,2.4642857142857144,1.717706712776882,84,Nadec Dairy V19,Groceries,Dairy,121.56,Mid-Range,Falcon Traders
+PRD-0211,2.5569620253164556,1.7078013714072433,79,HP Smartphones V3,Electronics,Smartphones,1827.8,Mid-Range,Falcon Traders
+PRD-0212,2.6133333333333333,1.8298820914114846,75,JBL Laptops V12,Electronics,Laptops,2056.29,Mid-Range,GCC Distributors
+PRD-0213,2.3684210526315788,1.2526463215998138,76,Lenovo Tablets V7,Electronics,Tablets,2094.5,Mid-Range,Orient Wholesale
+PRD-0214,2.5324675324675323,1.651031699657549,77,LG Headphones V2,Electronics,Headphones,2985.11,Mid-Range,Al Futtaim Trading
+PRD-0215,2.5316455696202533,1.6858037954848557,79,Dell Cameras V15,Electronics,Cameras,94.7,Budget,Falcon Traders
+PRD-0216,2.3048780487804876,1.4714486386059842,82,Sony Smart Watches V10,Electronics,Smart Watches,2238.02,Mid-Range,Orient Wholesale
+PRD-0217,2.8658536585365852,1.7691610282141876,82,Samsung Speakers V15,Electronics,Speakers,2274.7,Mid-Range,Direct Import
+PRD-0218,2.8902439024390243,1.5713963088700003,82,Xiaomi Chargers & Cables V15,Electronics,Chargers & Cables,2399.42,Mid-Range,MegaSource
+PRD-0219,3.0,1.7197228871276438,95,Adidas Men's Clothing V1,Fashion,Men's Clothing,561.41,Mid-Range,PrimeLine
+PRD-0220,3.0224719101123596,1.8338826675680584,89,Nike Women's Clothing V17,Fashion,Women's Clothing,920.83,Mid-Range,Al Futtaim Trading
+PRD-0221,3.261904761904762,1.7432765688896592,84,Aldo Shoes V15,Fashion,Shoes,812.84,Mid-Range,GCC Distributors
+PRD-0222,3.034090909090909,1.8964507905126207,88,Tommy Hilfiger Bags V13,Fashion,Bags,1343.72,Premium,Gulf Supply Co
+PRD-0223,2.8045977011494254,1.5237582093166127,87,H&M Accessories V6,Fashion,Accessories,427.65,Budget,Direct Import
+PRD-0224,2.913978494623656,1.7109361407701225,93,Levi's Jewellery V11,Fashion,Jewellery,532.95,Mid-Range,Falcon Traders
+PRD-0225,2.7590361445783134,1.6199244294763326,83,Black+Decker Kitchen Appliances V8,Home Essentials,Kitchen Appliances,1501.58,Mid-Range,Orient Wholesale
+PRD-0226,2.5875,1.6280278509731654,80,Black+Decker Bedding V16,Home Essentials,Bedding,2757.66,Luxury,Direct Import
+PRD-0227,2.7045454545454546,1.5174016729233546,88,Crate&Barrel Furniture V9,Home Essentials,Furniture,1960.67,Premium,NovaTrade
+PRD-0228,2.6506024096385543,1.7209876272550175,83,IKEA Home Decor V9,Home Essentials,Home Decor,2980.14,Luxury,Gulf Supply Co
+PRD-0229,2.5402298850574714,1.387691723197693,87,Philips Cleaning Supplies V13,Home Essentials,Cleaning Supplies,1224.34,Mid-Range,Orient Wholesale
+PRD-0230,2.844155844155844,1.5649527911572676,77,KitchenAid Storage V7,Home Essentials,Storage,1318.04,Mid-Range,Orient Wholesale
+PRD-0231,2.3333333333333335,1.2925489278645101,84,Dove Skincare V1,Beauty,Skincare,172.42,Mid-Range,NovaTrade
+PRD-0232,2.896551724137931,1.6638040104183554,87,L'Oreal Haircare V3,Beauty,Haircare,230.54,Mid-Range,Atlas Logistics
+PRD-0233,2.7721518987341773,1.6088646027445248,79,Maybelline Makeup V12,Beauty,Makeup,239.79,Mid-Range,Direct Import
+PRD-0234,2.3037974683544302,1.563644906733138,79,Maybelline Fragrances V11,Beauty,Fragrances,270.41,Mid-Range,PrimeLine
+PRD-0235,2.6,1.6061678868969071,90,Nivea Personal Care V11,Beauty,Personal Care,377.23,Premium,Al Futtaim Trading
+PRD-0236,2.7738095238095237,1.8970566324957607,84,Americana Beverages V2,Groceries,Beverages,43.45,Budget,Gulf Supply Co
+PRD-0237,2.7083333333333335,1.5422454820036153,72,Al Rawabi Snacks V16,Groceries,Snacks,107.0,Mid-Range,Falcon Traders
+PRD-0238,2.674698795180723,1.732814105795089,83,Al Ain Pantry Staples V4,Groceries,Pantry Staples,144.94,Premium,Falcon Traders
+PRD-0239,2.372093023255814,1.6091394238419856,86,Almarai Fresh Produce V7,Groceries,Fresh Produce,106.88,Mid-Range,Atlas Logistics
+PRD-0240,2.4615384615384617,1.3161564239358983,78,Almarai Dairy V4,Groceries,Dairy,115.63,Mid-Range,MegaSource
+PRD-0241,2.4556962025316458,1.647044504204895,79,Lenovo Smartphones V9,Electronics,Smartphones,4087.96,Premium,Falcon Traders
+PRD-0242,2.5125,1.4925447642927567,80,Bose Laptops V10,Electronics,Laptops,3250.7,Premium,Atlas Logistics
+PRD-0243,2.5714285714285716,1.8254275900190493,84,JBL Tablets V4,Electronics,Tablets,1799.44,Mid-Range,PrimeLine
+PRD-0244,2.45679012345679,1.541503995421755,81,Huawei Headphones V18,Electronics,Headphones,4057.17,Premium,Direct Import
+PRD-0245,2.7625,1.5609454291907172,80,Samsung Cameras V5,Electronics,Cameras,3697.53,Premium,Al Futtaim Trading
+PRD-0246,2.3411764705882354,1.4188605520298467,85,Xiaomi Smart Watches V14,Electronics,Smart Watches,1070.62,Budget,Orient Wholesale
+PRD-0247,2.5625,1.6369449005983485,80,Bose Speakers V7,Electronics,Speakers,4939.54,Luxury,Orient Wholesale
+PRD-0248,2.5641025641025643,1.4646460818874112,78,Samsung Chargers & Cables V19,Electronics,Chargers & Cables,128.31,Budget,Gulf Supply Co
+PRD-0249,2.9148936170212765,1.8587750300175883,94,Aldo Men's Clothing V1,Fashion,Men's Clothing,694.34,Mid-Range,Gulf Supply Co
+PRD-0250,3.1868131868131866,1.7121272532670382,91,Nike Women's Clothing V9,Fashion,Women's Clothing,820.34,Mid-Range,PrimeLine
+PRD-0251,3.010869565217391,2.0191096134562527,92,Adidas Shoes V8,Fashion,Shoes,901.55,Mid-Range,MegaSource
+PRD-0252,3.1363636363636362,1.7098888730565847,88,Ralph Lauren Bags V6,Fashion,Bags,1312.23,Premium,GCC Distributors
+PRD-0253,3.546511627906977,1.8702436251756775,86,Tommy Hilfiger Accessories V8,Fashion,Accessories,775.6,Mid-Range,MegaSource
+PRD-0254,3.131868131868132,2.045095983668635,91,Aldo Jewellery V16,Fashion,Jewellery,1916.52,Luxury,Falcon Traders
+PRD-0255,2.875,1.747329653940615,88,Black+Decker Kitchen Appliances V3,Home Essentials,Kitchen Appliances,1279.61,Mid-Range,PrimeLine
+PRD-0256,2.6296296296296298,1.4003967691733334,81,Dyson Bedding V8,Home Essentials,Bedding,2923.01,Luxury,Atlas Logistics
+PRD-0257,2.6136363636363638,1.5715269548108204,88,Dyson Furniture V7,Home Essentials,Furniture,746.1,Budget,NovaTrade
+PRD-0258,2.3333333333333335,1.4378510807232712,90,Bosch Home Decor V14,Home Essentials,Home Decor,2481.68,Premium,Gulf Supply Co
+PRD-0259,2.5421686746987953,1.617746134771378,83,IKEA Cleaning Supplies V1,Home Essentials,Cleaning Supplies,697.52,Budget,Al Futtaim Trading
+PRD-0260,2.404255319148936,1.4614703815153667,94,Dyson Storage V6,Home Essentials,Storage,853.52,Mid-Range,Al Futtaim Trading
+PRD-0261,2.7126436781609193,1.63471102614507,87,Nivea Skincare V17,Beauty,Skincare,256.03,Mid-Range,Falcon Traders
+PRD-0262,2.518987341772152,1.5263561392873812,79,Nivea Haircare V14,Beauty,Haircare,411.46,Premium,MegaSource
+PRD-0263,2.15,1.2437183937845313,80,MAC Makeup V2,Beauty,Makeup,398.16,Premium,Al Futtaim Trading
+PRD-0264,2.4047619047619047,1.599088954622703,84,Maybelline Fragrances V1,Beauty,Fragrances,479.3,Luxury,Gulf Supply Co
+PRD-0265,2.847058823529412,1.9548832771935467,85,L'Oreal Personal Care V13,Beauty,Personal Care,309.03,Premium,Direct Import
+PRD-0266,2.4761904761904763,1.451847103339215,84,Nadec Beverages V13,Groceries,Beverages,18.29,Budget,Gulf Supply Co
+PRD-0267,2.588235294117647,1.69939847654187,85,Nadec Snacks V19,Groceries,Snacks,59.16,Mid-Range,Al Futtaim Trading
+PRD-0268,2.623529411764706,1.5195274217447259,85,Lacnor Pantry Staples V11,Groceries,Pantry Staples,157.25,Premium,GCC Distributors
+PRD-0269,2.681318681318681,1.5908007828282993,91,Lacnor Fresh Produce V1,Groceries,Fresh Produce,125.8,Premium,Gulf Supply Co
+PRD-0270,2.4743589743589745,1.4921818678052374,78,Al Ain Dairy V4,Groceries,Dairy,199.36,Luxury,MegaSource
+PRD-0271,2.775,1.7644520790433804,80,Lenovo Smartphones V7,Electronics,Smartphones,3635.37,Premium,MegaSource
+PRD-0272,2.358974358974359,1.450251737882118,78,Lenovo Laptops V2,Electronics,Laptops,3681.39,Premium,Direct Import
+PRD-0273,2.7023809523809526,1.6558022254343359,84,HP Tablets V1,Electronics,Tablets,3962.17,Premium,Direct Import
+PRD-0274,2.5949367088607596,1.4808087476865224,79,Huawei Headphones V5,Electronics,Headphones,1243.95,Budget,Gulf Supply Co
+PRD-0275,2.4523809523809526,1.5631660943959094,84,Samsung Cameras V4,Electronics,Cameras,593.19,Budget,GCC Distributors
+PRD-0276,2.7341772151898733,1.6848408641242396,79,LG Smart Watches V9,Electronics,Smart Watches,1255.22,Budget,Gulf Supply Co
+PRD-0277,2.413793103448276,1.3771534860493695,87,HP Speakers V16,Electronics,Speakers,1992.35,Mid-Range,NovaTrade
+PRD-0278,2.4941176470588236,1.5783017501624417,85,Huawei Chargers & Cables V11,Electronics,Chargers & Cables,4655.08,Luxury,PrimeLine
+PRD-0279,2.967391304347826,1.5650796908160534,92,H&M Men's Clothing V13,Fashion,Men's Clothing,791.11,Mid-Range,Al Futtaim Trading
+PRD-0280,3.139784946236559,1.9813883903084681,93,Puma Women's Clothing V8,Fashion,Women's Clothing,1482.74,Premium,Atlas Logistics
+PRD-0281,2.6,1.5564292178291819,90,Mango Shoes V11,Fashion,Shoes,1500.03,Premium,Gulf Supply Co
+PRD-0282,3.0588235294117645,1.713760423722046,85,Nike Bags V5,Fashion,Bags,1332.9,Premium,Direct Import
+PRD-0283,2.852272727272727,1.7122934323088752,88,Levi's Accessories V17,Fashion,Accessories,1535.81,Premium,Atlas Logistics
+PRD-0284,3.106382978723404,1.9425517255890208,94,Ralph Lauren Jewellery V17,Fashion,Jewellery,1260.59,Premium,Gulf Supply Co
+PRD-0285,2.640449438202247,1.7853392280869962,89,Black+Decker Kitchen Appliances V18,Home Essentials,Kitchen Appliances,796.93,Mid-Range,Falcon Traders
+PRD-0286,2.654320987654321,1.484591642735137,81,Bosch Bedding V13,Home Essentials,Bedding,393.2,Budget,Direct Import
+PRD-0287,2.7261904761904763,1.5932931001673025,84,Crate&Barrel Furniture V17,Home Essentials,Furniture,2249.26,Premium,Atlas Logistics
+PRD-0288,2.7294117647058824,1.6930406240317593,85,Philips Home Decor V14,Home Essentials,Home Decor,689.35,Budget,Falcon Traders
+PRD-0289,2.558139534883721,1.4438889574608662,86,IKEA Cleaning Supplies V17,Home Essentials,Cleaning Supplies,507.78,Budget,Atlas Logistics
+PRD-0290,2.85,1.821808810433233,80,Bosch Storage V7,Home Essentials,Storage,872.0,Mid-Range,NovaTrade
+PRD-0291,2.6265060240963853,1.4874338958338493,83,The Ordinary Skincare V8,Beauty,Skincare,278.85,Mid-Range,PrimeLine
+PRD-0292,2.623529411764706,1.4307546342854922,85,Olay Haircare V11,Beauty,Haircare,333.24,Premium,Orient Wholesale
+PRD-0293,2.6666666666666665,1.7106744068953994,78,Nivea Makeup V18,Beauty,Makeup,276.68,Mid-Range,Al Futtaim Trading
+PRD-0294,2.4597701149425286,1.396045892005299,87,Olay Fragrances V5,Beauty,Fragrances,422.74,Premium,NovaTrade
+PRD-0295,2.4,1.4158961490031339,85,Estee Lauder Personal Care V15,Beauty,Personal Care,311.79,Premium,Orient Wholesale
+PRD-0296,2.539325842696629,1.5525359004433599,89,Al Rawabi Beverages V16,Groceries,Beverages,89.59,Mid-Range,Atlas Logistics
+PRD-0297,2.4285714285714284,1.3106212477590362,84,Almarai Snacks V10,Groceries,Snacks,149.63,Premium,Direct Import
+PRD-0298,2.2941176470588234,1.6317061579813932,85,Al Rawabi Pantry Staples V13,Groceries,Pantry Staples,163.95,Premium,Orient Wholesale
+PRD-0299,2.7625,1.577080703167659,80,Al Ain Fresh Produce V11,Groceries,Fresh Produce,107.21,Mid-Range,Al Futtaim Trading
+PRD-0300,2.5833333333333335,1.7019360579591485,84,Americana Dairy V4,Groceries,Dairy,64.59,Mid-Range,Gulf Supply Co
+PRD-0301,2.448717948717949,1.5761817738918897,78,LG Smartphones V7,Electronics,Smartphones,3912.98,Premium,Direct Import
+PRD-0302,2.6451612903225805,1.5154649257221262,93,Huawei Laptops V17,Electronics,Laptops,3116.97,Premium,PrimeLine
+PRD-0303,2.3908045977011496,1.496945120547879,87,Lenovo Tablets V4,Electronics,Tablets,2430.82,Mid-Range,Atlas Logistics
+PRD-0304,2.448717948717949,1.5512662268053496,78,JBL Headphones V19,Electronics,Headphones,3398.52,Premium,NovaTrade
+PRD-0305,2.345679012345679,1.3053782385496597,81,Sony Cameras V13,Electronics,Cameras,339.83,Budget,Gulf Supply Co
+PRD-0306,3.049382716049383,1.87684066031124,81,Lenovo Smart Watches V17,Electronics,Smart Watches,3690.75,Premium,Orient Wholesale
+PRD-0307,2.5365853658536586,1.5411645584837481,82,Xiaomi Speakers V15,Electronics,Speakers,1532.25,Mid-Range,MegaSource
+PRD-0308,2.5517241379310347,1.6193497165253048,87,Xiaomi Chargers & Cables V5,Electronics,Chargers & Cables,1949.97,Mid-Range,Orient Wholesale
+PRD-0309,3.161290322580645,1.7401294465882677,93,Adidas Men's Clothing V13,Fashion,Men's Clothing,743.6,Mid-Range,MegaSource
+PRD-0310,2.9347826086956523,1.8682091549736035,92,Zara Women's Clothing V10,Fashion,Women's Clothing,1861.35,Luxury,Al Futtaim Trading
+PRD-0311,2.956043956043956,1.7186046530839931,91,Aldo Shoes V5,Fashion,Shoes,1749.28,Luxury,Gulf Supply Co
+PRD-0312,3.313953488372093,2.0708715295567868,86,Levi's Bags V18,Fashion,Bags,1273.41,Premium,Al Futtaim Trading
+PRD-0313,3.2842105263157895,2.359512922575952,95,Zara Accessories V4,Fashion,Accessories,1567.02,Premium,Direct Import
+PRD-0314,3.09375,2.0829034644229827,96,Ralph Lauren Jewellery V7,Fashion,Jewellery,142.4,Budget,Al Futtaim Trading
+PRD-0315,2.426829268292683,1.414479687130795,82,KitchenAid Kitchen Appliances V13,Home Essentials,Kitchen Appliances,2720.64,Luxury,MegaSource
+PRD-0316,2.425,1.4388374350693556,80,Dyson Bedding V18,Home Essentials,Bedding,486.02,Budget,Falcon Traders
+PRD-0317,2.8255813953488373,1.892349056627868,86,Tefal Furniture V15,Home Essentials,Furniture,434.95,Budget,GCC Distributors
+PRD-0318,2.85,1.772504485720342,80,Crate&Barrel Home Decor V16,Home Essentials,Home Decor,1998.09,Premium,PrimeLine
+PRD-0319,2.448717948717949,1.4109721793297314,78,Bosch Cleaning Supplies V18,Home Essentials,Cleaning Supplies,175.73,Budget,Direct Import
+PRD-0320,3.0123456790123457,1.7570844256928422,81,Tefal Storage V12,Home Essentials,Storage,2180.96,Premium,Orient Wholesale
+PRD-0321,2.6341463414634148,1.6064084249351096,82,The Ordinary Skincare V1,Beauty,Skincare,25.69,Budget,NovaTrade
+PRD-0322,2.524390243902439,1.2883678042065432,82,Estee Lauder Haircare V11,Beauty,Haircare,70.66,Budget,Orient Wholesale
+PRD-0323,2.186046511627907,1.3417427465096348,86,Olay Makeup V10,Beauty,Makeup,358.3,Premium,Direct Import
+PRD-0324,2.764705882352941,1.5934916649529451,85,Dove Fragrances V10,Beauty,Fragrances,473.66,Luxury,GCC Distributors
+PRD-0325,2.413793103448276,1.2061058241388487,87,MAC Personal Care V10,Beauty,Personal Care,330.72,Premium,Al Futtaim Trading
+PRD-0326,2.493150684931507,1.3552704493449192,73,Al Rawabi Beverages V7,Groceries,Beverages,159.83,Premium,Direct Import
+PRD-0327,2.6202531645569622,1.6037120199020518,79,Al Ain Snacks V15,Groceries,Snacks,111.25,Mid-Range,MegaSource
+PRD-0328,2.451219512195122,1.343961704190496,82,Al Ain Pantry Staples V17,Groceries,Pantry Staples,174.76,Luxury,GCC Distributors
+PRD-0329,2.58974358974359,1.3716602645888234,78,Almarai Fresh Produce V18,Groceries,Fresh Produce,23.36,Budget,Al Futtaim Trading
+PRD-0330,2.5294117647058822,1.7700432823206655,85,Lacnor Dairy V8,Groceries,Dairy,193.07,Luxury,Atlas Logistics
+PRD-0331,2.36144578313253,1.5817427348787656,83,Xiaomi Smartphones V15,Electronics,Smartphones,3974.63,Premium,Atlas Logistics
+PRD-0332,2.506172839506173,1.5175923101258404,81,Apple Laptops V2,Electronics,Laptops,831.88,Budget,PrimeLine
+PRD-0333,2.5125,1.653486917801822,80,Sony Tablets V5,Electronics,Tablets,1847.35,Mid-Range,Direct Import
+PRD-0334,2.3055555555555554,1.4596824745291608,72,LG Headphones V9,Electronics,Headphones,4003.04,Premium,PrimeLine
+PRD-0335,2.4375,1.4038261459672512,80,Samsung Cameras V5,Electronics,Cameras,2117.92,Mid-Range,Orient Wholesale
+PRD-0336,2.3529411764705883,1.3689227808141453,85,Sony Smart Watches V5,Electronics,Smart Watches,2660.63,Mid-Range,Al Futtaim Trading
+PRD-0337,2.375,1.2253312946339026,88,Xiaomi Speakers V2,Electronics,Speakers,4297.98,Luxury,MegaSource
+PRD-0338,2.5324675324675323,1.4742028674258931,77,Sony Chargers & Cables V1,Electronics,Chargers & Cables,4405.12,Luxury,Direct Import
+PRD-0339,3.239130434782609,2.0615238427504012,92,Nike Men's Clothing V16,Fashion,Men's Clothing,309.68,Budget,MegaSource
+PRD-0340,3.3666666666666667,1.9340241565715381,90,Zara Women's Clothing V3,Fashion,Women's Clothing,1687.65,Premium,NovaTrade
+PRD-0341,3.3846153846153846,2.031798495964875,91,Adidas Shoes V1,Fashion,Shoes,1486.41,Premium,Atlas Logistics
+PRD-0342,3.5730337078651684,2.0774090093269275,89,Tommy Hilfiger Bags V15,Fashion,Bags,580.17,Mid-Range,MegaSource
+PRD-0343,3.6373626373626373,2.3452859741119627,91,Puma Accessories V17,Fashion,Accessories,95.38,Budget,PrimeLine
+PRD-0344,3.218390804597701,1.7746620205989425,87,Mango Jewellery V1,Fashion,Jewellery,1583.24,Premium,MegaSource
+PRD-0345,2.4941176470588236,1.615575449681458,85,Tefal Kitchen Appliances V4,Home Essentials,Kitchen Appliances,20.56,Budget,Direct Import
+PRD-0346,2.32183908045977,1.385088804755713,87,Crate&Barrel Bedding V14,Home Essentials,Bedding,403.97,Budget,Gulf Supply Co
+PRD-0347,2.6867469879518073,1.7525431753727767,83,IKEA Furniture V19,Home Essentials,Furniture,145.23,Budget,Al Futtaim Trading
+PRD-0348,2.5977011494252875,1.6667735865196547,87,Tefal Home Decor V13,Home Essentials,Home Decor,2266.81,Premium,PrimeLine
+PRD-0349,2.6511627906976742,1.9868239026763888,86,Black+Decker Cleaning Supplies V14,Home Essentials,Cleaning Supplies,2185.48,Premium,Atlas Logistics
+PRD-0350,3.043010752688172,2.0531734635978163,93,Black+Decker Storage V9,Home Essentials,Storage,378.34,Budget,NovaTrade
+PRD-0351,2.453333333333333,1.596392329118525,75,Estee Lauder Skincare V9,Beauty,Skincare,152.66,Mid-Range,Gulf Supply Co
+PRD-0352,2.3095238095238093,1.3882136434671013,84,Clinique Haircare V14,Beauty,Haircare,440.46,Luxury,MegaSource
+PRD-0353,2.6341463414634148,1.559615298576656,82,The Ordinary Makeup V12,Beauty,Makeup,494.68,Luxury,Al Futtaim Trading
+PRD-0354,2.625,1.4646210917943028,88,Maybelline Fragrances V5,Beauty,Fragrances,293.07,Mid-Range,Al Futtaim Trading
+PRD-0355,2.602409638554217,1.8141702331997172,83,L'Oreal Personal Care V1,Beauty,Personal Care,372.72,Premium,Atlas Logistics
+PRD-0356,2.4814814814814814,1.323925140549033,81,Lacnor Beverages V12,Groceries,Beverages,140.42,Premium,Orient Wholesale
+PRD-0357,2.409090909090909,1.5583395498286259,88,Nestle Snacks V7,Groceries,Snacks,179.04,Luxury,Gulf Supply Co
+PRD-0358,2.4166666666666665,1.3006794640775616,84,KDD Pantry Staples V2,Groceries,Pantry Staples,158.42,Premium,Atlas Logistics
+PRD-0359,2.857142857142857,1.7450251522413331,77,Nadec Fresh Produce V18,Groceries,Fresh Produce,97.21,Mid-Range,NovaTrade
+PRD-0360,2.602409638554217,1.7103683745004556,83,Lacnor Dairy V19,Groceries,Dairy,97.14,Mid-Range,Falcon Traders
+PRD-0361,2.548780487804878,1.5646751646819856,82,Samsung Smartphones V13,Electronics,Smartphones,2279.8,Mid-Range,Gulf Supply Co
+PRD-0362,2.4827586206896552,1.4536407297854237,87,JBL Laptops V14,Electronics,Laptops,2974.79,Mid-Range,NovaTrade
+PRD-0363,2.738095238095238,1.4736157287846887,84,JBL Tablets V10,Electronics,Tablets,231.77,Budget,MegaSource
+PRD-0364,2.54320987654321,1.581529186547385,81,Bose Headphones V17,Electronics,Headphones,2015.22,Mid-Range,Atlas Logistics
+PRD-0365,2.6,1.6845883288916128,75,Dell Cameras V19,Electronics,Cameras,1758.85,Mid-Range,NovaTrade
+PRD-0366,2.375,1.30602304823906,80,JBL Smart Watches V13,Electronics,Smart Watches,2138.05,Mid-Range,NovaTrade
+PRD-0367,2.3176470588235296,1.2650217832293709,85,Huawei Speakers V13,Electronics,Speakers,4777.55,Luxury,PrimeLine
+PRD-0368,2.5925925925925926,1.571446608843089,81,Samsung Chargers & Cables V1,Electronics,Chargers & Cables,3038.79,Premium,Gulf Supply Co
+PRD-0369,2.9318181818181817,1.843257078168248,88,H&M Men's Clothing V19,Fashion,Men's Clothing,211.8,Budget,Orient Wholesale
+PRD-0370,2.9591836734693877,2.040408122440814,98,Tommy Hilfiger Women's Clothing V19,Fashion,Women's Clothing,842.97,Mid-Range,Falcon Traders
+PRD-0371,3.311111111111111,2.246817696831789,90,H&M Shoes V2,Fashion,Shoes,303.58,Budget,MegaSource
+PRD-0372,2.7096774193548385,1.684847078348464,93,Nike Bags V9,Fashion,Bags,1081.92,Mid-Range,Al Futtaim Trading
+PRD-0373,3.1808510638297873,1.9672740047684172,94,Zara Accessories V6,Fashion,Accessories,196.25,Budget,Direct Import
+PRD-0374,3.3333333333333335,1.8113251713605965,90,Levi's Jewellery V9,Fashion,Jewellery,1708.13,Luxury,Direct Import
+PRD-0375,2.5113636363636362,1.728691739615976,88,Black+Decker Kitchen Appliances V12,Home Essentials,Kitchen Appliances,2371.18,Premium,Orient Wholesale
+PRD-0376,2.8117647058823527,1.5468410024416646,85,KitchenAid Bedding V4,Home Essentials,Bedding,314.64,Budget,NovaTrade
+PRD-0377,2.430379746835443,1.184120839118978,79,Crate&Barrel Furniture V1,Home Essentials,Furniture,1136.17,Mid-Range,NovaTrade
+PRD-0378,2.534090909090909,1.715037371908508,88,KitchenAid Home Decor V18,Home Essentials,Home Decor,480.29,Budget,Al Futtaim Trading
+PRD-0379,2.953488372093023,1.651430586557044,86,Tefal Cleaning Supplies V5,Home Essentials,Cleaning Supplies,1169.91,Mid-Range,Atlas Logistics
+PRD-0380,2.7804878048780486,1.6557001446473467,82,Philips Storage V1,Home Essentials,Storage,2528.34,Premium,Gulf Supply Co
+PRD-0381,2.5443037974683542,1.508926162187571,79,L'Oreal Skincare V14,Beauty,Skincare,83.17,Budget,MegaSource
+PRD-0382,2.5681818181818183,1.3796172594796452,88,MAC Haircare V10,Beauty,Haircare,26.33,Budget,Direct Import
+PRD-0383,2.4352941176470586,1.331371105142305,85,Dove Makeup V17,Beauty,Makeup,478.62,Luxury,Gulf Supply Co
+PRD-0384,2.348314606741573,1.617385120239018,89,L'Oreal Fragrances V5,Beauty,Fragrances,201.97,Mid-Range,Orient Wholesale
+PRD-0385,2.3703703703703702,1.382429423555181,81,L'Oreal Personal Care V10,Beauty,Personal Care,273.14,Mid-Range,GCC Distributors
+PRD-0386,2.5647058823529414,1.5845012646580883,85,Al Rawabi Beverages V12,Groceries,Beverages,143.26,Premium,Direct Import
+PRD-0387,2.2435897435897436,1.452144830491989,78,Al Ain Snacks V13,Groceries,Snacks,166.98,Premium,GCC Distributors
+PRD-0388,2.4698795180722892,1.6028735582832687,83,Nestle Pantry Staples V18,Groceries,Pantry Staples,45.43,Budget,Atlas Logistics
+PRD-0389,2.364705882352941,1.4462353330822277,85,KDD Fresh Produce V5,Groceries,Fresh Produce,116.03,Mid-Range,Gulf Supply Co
+PRD-0390,2.628205128205128,1.7809159642334815,78,KDD Dairy V2,Groceries,Dairy,49.41,Budget,MegaSource
+PRD-0391,2.7325581395348837,1.5898532570438597,86,Xiaomi Smartphones V9,Electronics,Smartphones,238.01,Budget,Falcon Traders
+PRD-0392,2.9876543209876543,1.8061964674454285,81,Xiaomi Laptops V12,Electronics,Laptops,4849.56,Luxury,Gulf Supply Co
+PRD-0393,2.522727272727273,1.681387445194249,88,HP Tablets V15,Electronics,Tablets,2964.22,Mid-Range,Orient Wholesale
+PRD-0394,2.817073170731707,1.7436165677466724,82,Sony Headphones V18,Electronics,Headphones,2907.53,Mid-Range,Al Futtaim Trading
+PRD-0395,2.3855421686746987,1.4636350113231271,83,LG Cameras V17,Electronics,Cameras,4042.62,Premium,NovaTrade
+PRD-0396,2.32967032967033,1.4224778463804713,91,Samsung Smart Watches V3,Electronics,Smart Watches,1527.25,Mid-Range,Direct Import
+PRD-0397,2.4166666666666665,1.6147537641620477,84,Lenovo Speakers V16,Electronics,Speakers,144.62,Budget,GCC Distributors
+PRD-0398,2.6538461538461537,1.6735289960736563,78,Bose Chargers & Cables V15,Electronics,Chargers & Cables,1429.86,Mid-Range,Al Futtaim Trading
+PRD-0399,3.15625,1.8936354620564895,96,Nike Men's Clothing V15,Fashion,Men's Clothing,425.28,Budget,Direct Import
+PRD-0400,3.1030927835051547,2.079085015509999,97,Ralph Lauren Women's Clothing V1,Fashion,Women's Clothing,1876.07,Luxury,Gulf Supply Co
+PRD-0401,3.0105263157894737,2.018503431511454,95,Nike Shoes V4,Fashion,Shoes,1238.8,Premium,MegaSource
+PRD-0402,3.2111111111111112,1.9342823448924922,90,Nike Bags V2,Fashion,Bags,1111.79,Mid-Range,Al Futtaim Trading
+PRD-0403,3.3541666666666665,1.8693042143038237,96,Levi's Accessories V2,Fashion,Accessories,620.14,Mid-Range,GCC Distributors
+PRD-0404,3.2282608695652173,1.6381660938315914,92,Aldo Jewellery V2,Fashion,Jewellery,823.66,Mid-Range,PrimeLine
+PRD-0405,2.852272727272727,1.7716786813788348,88,Tefal Kitchen Appliances V7,Home Essentials,Kitchen Appliances,2414.38,Premium,NovaTrade
+PRD-0406,2.3058823529411763,1.4059696654907292,85,IKEA Bedding V19,Home Essentials,Bedding,1928.62,Premium,Direct Import
+PRD-0407,3.067415730337079,2.0270766725923135,89,Tefal Furniture V10,Home Essentials,Furniture,1950.5,Premium,Falcon Traders
+PRD-0408,2.7613636363636362,1.787532288474994,88,Dyson Home Decor V18,Home Essentials,Home Decor,1881.86,Premium,GCC Distributors
+PRD-0409,2.5604395604395602,1.484802951451742,91,Dyson Cleaning Supplies V13,Home Essentials,Cleaning Supplies,719.27,Budget,PrimeLine
+PRD-0410,2.7721518987341773,1.576667754284394,79,Crate&Barrel Storage V2,Home Essentials,Storage,828.8,Mid-Range,GCC Distributors
+PRD-0411,2.1139240506329116,0.9998377018572449,79,Estee Lauder Skincare V17,Beauty,Skincare,320.34,Premium,Falcon Traders
+PRD-0412,2.2962962962962963,1.435657031157202,81,Maybelline Haircare V18,Beauty,Haircare,148.94,Mid-Range,Atlas Logistics
+PRD-0413,2.6582278481012658,1.5265687681299935,79,The Ordinary Makeup V4,Beauty,Makeup,180.08,Mid-Range,Gulf Supply Co
+PRD-0414,2.2588235294117647,1.3376680239494845,85,Maybelline Fragrances V6,Beauty,Fragrances,447.56,Luxury,Atlas Logistics
+PRD-0415,2.4216867469879517,1.5859173072874648,83,MAC Personal Care V10,Beauty,Personal Care,58.31,Budget,PrimeLine
+PRD-0416,2.7411764705882353,1.7054041636352768,85,Lacnor Beverages V12,Groceries,Beverages,144.04,Premium,NovaTrade
+PRD-0417,2.5697674418604652,1.4756111210527505,86,Al Ain Snacks V5,Groceries,Snacks,142.0,Premium,Falcon Traders
+PRD-0418,2.6785714285714284,1.7157015094518289,84,Almarai Pantry Staples V9,Groceries,Pantry Staples,75.21,Mid-Range,Al Futtaim Trading
+PRD-0419,2.3658536585365852,1.519520677526599,82,Americana Fresh Produce V18,Groceries,Fresh Produce,26.64,Budget,Direct Import
+PRD-0420,2.625,1.5996587279720045,88,Lacnor Dairy V6,Groceries,Dairy,86.08,Mid-Range,MegaSource
+PRD-0421,2.9753086419753085,1.72463988010523,81,JBL Smartphones V8,Electronics,Smartphones,3256.18,Premium,PrimeLine
+PRD-0422,2.4597701149425286,1.4451570905288469,87,LG Laptops V12,Electronics,Laptops,3706.06,Premium,Direct Import
+PRD-0423,2.36144578313253,1.2743081647913712,83,Xiaomi Tablets V13,Electronics,Tablets,3580.37,Premium,Orient Wholesale
+PRD-0424,2.625,1.553884475122046,80,Samsung Headphones V15,Electronics,Headphones,601.99,Budget,Direct Import
+PRD-0425,2.602409638554217,1.4477885494119658,83,Huawei Cameras V3,Electronics,Cameras,122.73,Budget,MegaSource
+PRD-0426,2.686046511627907,1.5435758934978505,86,Samsung Smart Watches V4,Electronics,Smart Watches,4535.03,Luxury,Falcon Traders
+PRD-0427,2.847058823529412,1.3318969854429175,85,Xiaomi Speakers V12,Electronics,Speakers,2018.36,Mid-Range,MegaSource
+PRD-0428,2.458823529411765,1.4602098770909824,85,Dell Chargers & Cables V2,Electronics,Chargers & Cables,428.11,Budget,Direct Import
+PRD-0429,3.1797752808988764,1.8742380133658743,89,Levi's Men's Clothing V12,Fashion,Men's Clothing,887.95,Mid-Range,Direct Import
+PRD-0430,3.0112359550561796,1.7352913170577962,89,Adidas Women's Clothing V9,Fashion,Women's Clothing,1110.31,Mid-Range,Atlas Logistics
+PRD-0431,3.511627906976744,2.0961824462945056,86,Zara Shoes V3,Fashion,Shoes,1224.11,Premium,Orient Wholesale
+PRD-0432,3.1979166666666665,1.9282923542629038,96,H&M Bags V12,Fashion,Bags,1218.48,Premium,Falcon Traders
+PRD-0433,2.774193548387097,1.5612775723054537,93,Adidas Accessories V11,Fashion,Accessories,1916.85,Luxury,MegaSource
+PRD-0434,3.120879120879121,2.1542473026051217,91,Mango Jewellery V10,Fashion,Jewellery,433.81,Budget,Orient Wholesale
+PRD-0435,2.3544303797468356,1.368491352413066,79,Philips Kitchen Appliances V8,Home Essentials,Kitchen Appliances,2544.64,Premium,Gulf Supply Co
+PRD-0436,2.49438202247191,1.5383255027465443,89,KitchenAid Bedding V15,Home Essentials,Bedding,508.37,Budget,Gulf Supply Co
+PRD-0437,2.927710843373494,2.0108433646905497,83,Black+Decker Furniture V17,Home Essentials,Furniture,885.7,Mid-Range,GCC Distributors
+PRD-0438,2.5168539325842696,1.706354164656341,89,Bosch Home Decor V1,Home Essentials,Home Decor,1501.99,Mid-Range,GCC Distributors
+PRD-0439,2.853932584269663,1.6483501517202586,89,Black+Decker Cleaning Supplies V6,Home Essentials,Cleaning Supplies,1598.39,Mid-Range,MegaSource
+PRD-0440,2.855421686746988,1.8087357808397009,83,Black+Decker Storage V14,Home Essentials,Storage,2424.76,Premium,Al Futtaim Trading
+PRD-0441,2.4285714285714284,1.4831236515951143,84,Nivea Skincare V11,Beauty,Skincare,231.09,Mid-Range,GCC Distributors
+PRD-0442,2.6666666666666665,1.4916097339430223,84,Nivea Haircare V16,Beauty,Haircare,67.81,Budget,Atlas Logistics
+PRD-0443,2.6049382716049383,1.4635488747021657,81,The Ordinary Makeup V18,Beauty,Makeup,121.27,Budget,Falcon Traders
+PRD-0444,2.5443037974683542,1.6076537160179798,79,Nivea Fragrances V17,Beauty,Fragrances,107.2,Budget,Direct Import
+PRD-0445,2.74025974025974,1.6415861825701368,77,Maybelline Personal Care V15,Beauty,Personal Care,484.02,Luxury,NovaTrade
+PRD-0446,2.176470588235294,1.196985007944418,85,Nestle Beverages V18,Groceries,Beverages,134.99,Premium,MegaSource
+PRD-0447,2.7126436781609193,1.4379252331778487,87,Lacnor Snacks V10,Groceries,Snacks,102.28,Mid-Range,Direct Import
+PRD-0448,2.765432098765432,1.5832845996398723,81,Al Rawabi Pantry Staples V16,Groceries,Pantry Staples,162.58,Premium,MegaSource
+PRD-0449,2.4125,1.309108789514764,80,Lacnor Fresh Produce V9,Groceries,Fresh Produce,52.93,Budget,MegaSource
+PRD-0450,2.7241379310344827,1.5971606723532699,87,Al Rawabi Dairy V7,Groceries,Dairy,198.07,Luxury,NovaTrade
+PRD-0451,2.289156626506024,1.427347193836992,83,Sony Smartphones V13,Electronics,Smartphones,1992.67,Mid-Range,Gulf Supply Co
+PRD-0452,2.419753086419753,1.386219657295194,81,LG Laptops V18,Electronics,Laptops,2890.51,Mid-Range,NovaTrade
+PRD-0453,2.419753086419753,1.421831543563303,81,Huawei Tablets V9,Electronics,Tablets,4392.91,Luxury,Direct Import
+PRD-0454,2.4069767441860463,1.544461885933047,86,Huawei Headphones V13,Electronics,Headphones,4783.78,Luxury,Orient Wholesale
+PRD-0455,2.4878048780487805,1.316972795532786,82,LG Cameras V19,Electronics,Cameras,2929.03,Mid-Range,Al Futtaim Trading
+PRD-0456,2.6951219512195124,1.512817862856881,82,Xiaomi Smart Watches V5,Electronics,Smart Watches,2179.01,Mid-Range,Direct Import
+PRD-0457,2.5609756097560976,1.5799481236647754,82,LG Speakers V9,Electronics,Speakers,4124.65,Premium,Al Futtaim Trading
+PRD-0458,2.902439024390244,1.782007164203643,82,Lenovo Chargers & Cables V4,Electronics,Chargers & Cables,212.41,Budget,Falcon Traders
+PRD-0459,3.215909090909091,1.8781799923315567,88,Nike Men's Clothing V2,Fashion,Men's Clothing,1028.63,Mid-Range,Orient Wholesale
+PRD-0460,3.0869565217391304,1.7138875154663114,92,Zara Women's Clothing V13,Fashion,Women's Clothing,1092.02,Mid-Range,Direct Import
+PRD-0461,2.968421052631579,1.7891673540584927,95,Puma Shoes V10,Fashion,Shoes,1538.13,Premium,Atlas Logistics
+PRD-0462,3.172043010752688,1.8155347512269149,93,Tommy Hilfiger Bags V3,Fashion,Bags,431.05,Budget,Al Futtaim Trading
+PRD-0463,3.27,2.1454909259028137,100,Levi's Accessories V13,Fashion,Accessories,1466.81,Premium,PrimeLine
+PRD-0464,2.9368421052631577,1.6032581607848377,95,Aldo Jewellery V16,Fashion,Jewellery,626.77,Mid-Range,Al Futtaim Trading
+PRD-0465,2.9871794871794872,1.9705203330466763,78,Black+Decker Kitchen Appliances V10,Home Essentials,Kitchen Appliances,393.56,Budget,Falcon Traders
+PRD-0466,2.659090909090909,1.6531847609113473,88,Crate&Barrel Bedding V11,Home Essentials,Bedding,518.62,Budget,Falcon Traders
+PRD-0467,2.7045454545454546,1.6550798911792746,88,Black+Decker Furniture V6,Home Essentials,Furniture,810.67,Mid-Range,NovaTrade
+PRD-0468,2.9642857142857144,1.9291450667246768,84,IKEA Home Decor V9,Home Essentials,Home Decor,2131.3,Premium,Atlas Logistics
+PRD-0469,2.4352941176470586,1.2483041717955319,85,Philips Cleaning Supplies V9,Home Essentials,Cleaning Supplies,2097.68,Premium,Orient Wholesale
+PRD-0470,3.022727272727273,1.7418267114098869,88,Bosch Storage V3,Home Essentials,Storage,655.91,Budget,NovaTrade
+PRD-0471,2.2409638554216866,1.1748415715277667,83,L'Oreal Skincare V15,Beauty,Skincare,367.62,Premium,Gulf Supply Co
+PRD-0472,2.4025974025974026,1.3597575273375249,77,Clinique Haircare V8,Beauty,Haircare,201.41,Mid-Range,Falcon Traders
+PRD-0473,2.103896103896104,1.3336181058389476,77,L'Oreal Makeup V6,Beauty,Makeup,485.57,Luxury,Orient Wholesale
+PRD-0474,2.475609756097561,1.2592924699377486,82,L'Oreal Fragrances V5,Beauty,Fragrances,484.01,Luxury,MegaSource
+PRD-0475,2.8375,1.6415780459706015,80,Estee Lauder Personal Care V12,Beauty,Personal Care,101.94,Budget,PrimeLine
+PRD-0476,2.5697674418604652,1.5608496756530783,86,Nadec Beverages V7,Groceries,Beverages,174.93,Luxury,Atlas Logistics
+PRD-0477,2.25,1.2308778334846457,84,Americana Snacks V1,Groceries,Snacks,116.49,Mid-Range,NovaTrade
+PRD-0478,2.6206896551724137,1.4725502266503572,87,Al Ain Pantry Staples V12,Groceries,Pantry Staples,61.09,Mid-Range,NovaTrade
+PRD-0479,2.375,1.426467709617809,80,KDD Fresh Produce V1,Groceries,Fresh Produce,70.14,Mid-Range,GCC Distributors
+PRD-0480,2.7125,1.6702440509917755,80,Al Rawabi Dairy V2,Groceries,Dairy,70.03,Mid-Range,PrimeLine
+PRD-0481,2.3292682926829267,1.4059387097329117,82,LG Smartphones V19,Electronics,Smartphones,4911.15,Luxury,MegaSource
+PRD-0482,2.6,1.6124515496597096,85,JBL Laptops V9,Electronics,Laptops,4952.29,Luxury,Orient Wholesale
+PRD-0483,2.552941176470588,1.5079620618012683,85,JBL Tablets V18,Electronics,Tablets,384.14,Budget,Falcon Traders
+PRD-0484,2.7976190476190474,1.8483451530853277,84,LG Headphones V3,Electronics,Headphones,2142.51,Mid-Range,Falcon Traders
+PRD-0485,2.586206896551724,1.4984621895264012,87,Apple Cameras V11,Electronics,Cameras,2441.05,Mid-Range,PrimeLine
+PRD-0486,2.3205128205128207,1.2220229103171485,78,Lenovo Smart Watches V9,Electronics,Smart Watches,901.95,Budget,MegaSource
+PRD-0487,2.5853658536585367,1.692038142115948,82,LG Speakers V3,Electronics,Speakers,3015.27,Mid-Range,MegaSource
+PRD-0488,2.844155844155844,1.5565222289055942,77,OnePlus Chargers & Cables V6,Electronics,Chargers & Cables,3396.33,Premium,Orient Wholesale
+PRD-0489,3.5425531914893615,1.8818024625058103,94,Adidas Men's Clothing V2,Fashion,Men's Clothing,521.56,Budget,Orient Wholesale
+PRD-0490,2.988888888888889,1.9631117493216206,90,Zara Women's Clothing V9,Fashion,Women's Clothing,60.33,Budget,Gulf Supply Co
+PRD-0491,2.831460674157303,1.810549609273507,89,Nike Shoes V6,Fashion,Shoes,1916.43,Luxury,MegaSource
+PRD-0492,3.5568181818181817,2.027727081238366,88,Zara Bags V15,Fashion,Bags,1011.14,Mid-Range,Gulf Supply Co
+PRD-0493,2.9770114942528734,1.9227947894125175,87,Mango Accessories V18,Fashion,Accessories,893.62,Mid-Range,Gulf Supply Co
+PRD-0494,3.208791208791209,1.8349476741948167,91,Ralph Lauren Jewellery V15,Fashion,Jewellery,1318.37,Premium,NovaTrade
+PRD-0495,3.0,1.9178532059415363,88,IKEA Kitchen Appliances V11,Home Essentials,Kitchen Appliances,67.12,Budget,GCC Distributors
+PRD-0496,2.819277108433735,1.539279038660577,83,Black+Decker Bedding V19,Home Essentials,Bedding,2855.44,Luxury,Gulf Supply Co
+PRD-0497,2.6987951807228914,1.6134717889182404,83,Tefal Furniture V14,Home Essentials,Furniture,864.25,Mid-Range,Atlas Logistics
+PRD-0498,2.4555555555555557,1.391475743256027,90,Tefal Home Decor V6,Home Essentials,Home Decor,2316.81,Premium,Orient Wholesale
+PRD-0499,2.8048780487804876,1.6809684480131981,82,KitchenAid Cleaning Supplies V6,Home Essentials,Cleaning Supplies,821.18,Mid-Range,Falcon Traders
+PRD-0500,2.528735632183908,1.3626161606960352,87,Crate&Barrel Storage V15,Home Essentials,Storage,1338.79,Mid-Range,GCC Distributors
+PRD-0501,2.371794871794872,1.3590387584562653,78,Maybelline Skincare V7,Beauty,Skincare,257.54,Mid-Range,MegaSource
+PRD-0502,2.4404761904761907,1.2927153683323573,84,Estee Lauder Haircare V3,Beauty,Haircare,464.65,Luxury,MegaSource
+PRD-0503,2.6944444444444446,1.7653861955406016,72,Maybelline Makeup V10,Beauty,Makeup,213.26,Mid-Range,Direct Import
+PRD-0504,2.730337078651685,1.5133049694431615,89,Maybelline Fragrances V19,Beauty,Fragrances,442.62,Luxury,Al Futtaim Trading
+PRD-0505,2.6785714285714284,1.5457732052488828,84,Clinique Personal Care V13,Beauty,Personal Care,155.26,Mid-Range,PrimeLine
+PRD-0506,2.63953488372093,1.7416205482431952,86,KDD Beverages V10,Groceries,Beverages,183.19,Luxury,NovaTrade
+PRD-0507,2.4814814814814814,1.574095860415679,81,Nadec Snacks V13,Groceries,Snacks,57.94,Mid-Range,Al Futtaim Trading
+PRD-0508,2.725,1.827878344011529,80,Americana Pantry Staples V17,Groceries,Pantry Staples,42.8,Budget,PrimeLine
+PRD-0509,2.2658227848101267,1.5166499922399288,79,Al Rawabi Fresh Produce V14,Groceries,Fresh Produce,150.93,Premium,Gulf Supply Co
+PRD-0510,2.793103448275862,1.6784401052311748,87,Americana Dairy V8,Groceries,Dairy,100.43,Mid-Range,Direct Import
+PRD-0511,2.6582278481012658,1.5265687681299935,79,Apple Smartphones V17,Electronics,Smartphones,2682.85,Mid-Range,Falcon Traders
+PRD-0512,2.574712643678161,1.6184415695787737,87,Sony Laptops V19,Electronics,Laptops,1245.61,Budget,Gulf Supply Co
+PRD-0513,2.6588235294117646,1.4188605520298467,85,Apple Tablets V19,Electronics,Tablets,2620.16,Mid-Range,MegaSource
+PRD-0514,2.3176470588235296,1.283705246411288,85,Xiaomi Headphones V15,Electronics,Headphones,2880.97,Mid-Range,NovaTrade
+PRD-0515,2.4,1.308201974109232,80,Samsung Cameras V2,Electronics,Cameras,2727.48,Mid-Range,Al Futtaim Trading
+PRD-0516,2.782051282051282,1.5512662268053496,78,HP Smart Watches V13,Electronics,Smart Watches,2898.28,Mid-Range,NovaTrade
+PRD-0517,2.8641975308641974,1.9219331831501913,81,Dell Speakers V5,Electronics,Speakers,630.16,Budget,Falcon Traders
+PRD-0518,2.2962962962962963,1.288840995278747,81,Samsung Chargers & Cables V1,Electronics,Chargers & Cables,3410.54,Premium,NovaTrade
+PRD-0519,2.9270833333333335,1.6367155279089418,96,Zara Men's Clothing V16,Fashion,Men's Clothing,1718.9,Luxury,Orient Wholesale
+PRD-0520,2.943820224719101,1.798734091229148,89,Levi's Women's Clothing V16,Fashion,Women's Clothing,1455.18,Premium,Orient Wholesale
+PRD-0521,3.2906976744186047,2.010948146696083,86,Nike Shoes V2,Fashion,Shoes,280.95,Budget,Orient Wholesale
+PRD-0522,3.2857142857142856,1.9223002094465094,91,Nike Bags V18,Fashion,Bags,56.33,Budget,Al Futtaim Trading
+PRD-0523,3.1363636363636362,1.9069251784911847,88,H&M Accessories V15,Fashion,Accessories,161.94,Budget,Gulf Supply Co
+PRD-0524,2.681318681318681,1.7440637149365392,91,Mango Jewellery V13,Fashion,Jewellery,1963.96,Luxury,MegaSource
+PRD-0525,2.6853932584269664,1.6278506857061659,89,KitchenAid Kitchen Appliances V14,Home Essentials,Kitchen Appliances,710.01,Budget,Atlas Logistics
+PRD-0526,2.552941176470588,1.6938676675201128,85,Tefal Bedding V11,Home Essentials,Bedding,2125.77,Premium,Falcon Traders
+PRD-0527,2.8068181818181817,1.6873971968376347,88,KitchenAid Furniture V2,Home Essentials,Furniture,2132.12,Premium,Atlas Logistics
+PRD-0528,2.9885057471264367,1.7219124905077454,87,KitchenAid Home Decor V5,Home Essentials,Home Decor,165.0,Budget,PrimeLine
+PRD-0529,2.348314606741573,1.3492516747130747,89,Crate&Barrel Cleaning Supplies V6,Home Essentials,Cleaning Supplies,1563.66,Mid-Range,Falcon Traders
+PRD-0530,2.727272727272727,1.319415341848472,88,IKEA Storage V10,Home Essentials,Storage,789.53,Mid-Range,Direct Import
+PRD-0531,2.4404761904761907,1.3294730406034332,84,Dove Skincare V8,Beauty,Skincare,321.71,Premium,Orient Wholesale
+PRD-0532,2.573170731707317,1.4743107852411819,82,Estee Lauder Haircare V12,Beauty,Haircare,305.89,Mid-Range,Falcon Traders
+PRD-0533,2.607142857142857,1.5678844402251628,84,L'Oreal Makeup V17,Beauty,Makeup,298.56,Mid-Range,MegaSource
+PRD-0534,2.5443037974683542,1.5258244375471783,79,The Ordinary Fragrances V1,Beauty,Fragrances,143.07,Mid-Range,Direct Import
+PRD-0535,2.392857142857143,1.3972249359049635,84,Clinique Personal Care V6,Beauty,Personal Care,414.53,Premium,Atlas Logistics
+PRD-0536,2.635294117647059,1.3526610354226596,85,Al Ain Beverages V8,Groceries,Beverages,155.86,Premium,NovaTrade
+PRD-0537,2.5316455696202533,1.5261434808204088,79,Lacnor Snacks V14,Groceries,Snacks,55.62,Mid-Range,GCC Distributors
+PRD-0538,2.689189189189189,1.5696232483622732,74,Al Rawabi Pantry Staples V8,Groceries,Pantry Staples,67.99,Mid-Range,PrimeLine
+PRD-0539,2.5609756097560976,1.656245650173536,82,Al Rawabi Fresh Produce V6,Groceries,Fresh Produce,135.02,Premium,Gulf Supply Co
+PRD-0540,2.7386363636363638,1.8351254658589686,88,Al Ain Dairy V10,Groceries,Dairy,68.69,Mid-Range,Al Futtaim Trading
+PRD-0541,2.419753086419753,1.3680661308107898,81,OnePlus Smartphones V11,Electronics,Smartphones,1245.41,Budget,Direct Import
+PRD-0542,2.1375,1.260337005363489,80,Sony Laptops V3,Electronics,Laptops,2059.76,Mid-Range,MegaSource
+PRD-0543,2.880952380952381,1.935120941426161,84,HP Tablets V11,Electronics,Tablets,134.89,Budget,Falcon Traders
+PRD-0544,2.5714285714285716,1.6811192075570407,84,Sony Headphones V10,Electronics,Headphones,4695.15,Luxury,Al Futtaim Trading
+PRD-0545,2.9367088607594938,1.6434935597129419,79,Bose Cameras V11,Electronics,Cameras,393.18,Budget,Orient Wholesale
+PRD-0546,2.848101265822785,1.7252915591205842,79,LG Smart Watches V5,Electronics,Smart Watches,2868.95,Mid-Range,Direct Import
+PRD-0547,2.6091954022988504,1.6660517443531988,87,Sony Speakers V14,Electronics,Speakers,2243.14,Mid-Range,GCC Distributors
+PRD-0548,2.88,1.651862176045159,75,OnePlus Chargers & Cables V11,Electronics,Chargers & Cables,3403.78,Premium,Direct Import
+PRD-0549,3.0555555555555554,1.813563820998301,90,Puma Men's Clothing V19,Fashion,Men's Clothing,137.15,Budget,NovaTrade
+PRD-0550,3.1443298969072164,2.015511156845255,97,Tommy Hilfiger Women's Clothing V18,Fashion,Women's Clothing,1210.63,Mid-Range,NovaTrade
+PRD-0551,2.8541666666666665,1.7769232229758483,96,H&M Shoes V6,Fashion,Shoes,67.72,Budget,Al Futtaim Trading
+PRD-0552,3.241758241758242,1.6887908846315614,91,Ralph Lauren Bags V5,Fashion,Bags,1908.46,Luxury,NovaTrade
+PRD-0553,3.1956521739130435,1.823166731989311,92,Levi's Accessories V8,Fashion,Accessories,1295.88,Premium,Atlas Logistics
+PRD-0554,3.1595744680851063,1.9581821254240774,94,Aldo Jewellery V16,Fashion,Jewellery,196.59,Budget,PrimeLine
+PRD-0555,2.4285714285714284,1.3121754879886285,77,Crate&Barrel Kitchen Appliances V9,Home Essentials,Kitchen Appliances,2591.73,Luxury,Al Futtaim Trading
+PRD-0556,2.901098901098901,1.6670329267890236,91,Tefal Bedding V8,Home Essentials,Bedding,109.48,Budget,Direct Import
+PRD-0557,2.8674698795180724,1.694834939350339,83,Black+Decker Furniture V19,Home Essentials,Furniture,401.25,Budget,GCC Distributors
+PRD-0558,2.586206896551724,1.5741496348743789,87,Philips Home Decor V18,Home Essentials,Home Decor,1260.33,Mid-Range,MegaSource
+PRD-0559,2.5853658536585367,1.3694300834243178,82,Crate&Barrel Cleaning Supplies V8,Home Essentials,Cleaning Supplies,320.91,Budget,Atlas Logistics
+PRD-0560,2.9166666666666665,1.7983146951998934,84,Crate&Barrel Storage V8,Home Essentials,Storage,45.94,Budget,Atlas Logistics
+PRD-0561,2.691358024691358,1.5862059710882597,81,Olay Skincare V4,Beauty,Skincare,192.31,Mid-Range,GCC Distributors
+PRD-0562,2.8045977011494254,1.9400256559066553,87,Nivea Haircare V2,Beauty,Haircare,434.36,Luxury,PrimeLine
+PRD-0563,2.4942528735632186,1.6129819504634006,87,Dove Makeup V16,Beauty,Makeup,247.07,Mid-Range,PrimeLine
+PRD-0564,2.658536585365854,1.4334583252574609,82,L'Oreal Fragrances V10,Beauty,Fragrances,229.25,Mid-Range,Direct Import
+PRD-0565,2.7209302325581395,1.6638096807924785,86,Estee Lauder Personal Care V15,Beauty,Personal Care,191.45,Mid-Range,Falcon Traders
+PRD-0566,2.6049382716049383,1.5864978123659597,81,Americana Beverages V17,Groceries,Beverages,13.77,Budget,Orient Wholesale
+PRD-0567,2.7045454545454546,1.8455232626148785,88,Al Rawabi Snacks V6,Groceries,Snacks,77.44,Mid-Range,Al Futtaim Trading
+PRD-0568,2.9431818181818183,1.8837353118691762,88,Al Ain Pantry Staples V16,Groceries,Pantry Staples,75.47,Mid-Range,PrimeLine
+PRD-0569,2.369047619047619,1.2201102251684182,84,Americana Fresh Produce V17,Groceries,Fresh Produce,93.53,Mid-Range,Direct Import
+PRD-0570,2.5632183908045976,1.5529503011356738,87,KDD Dairy V4,Groceries,Dairy,115.71,Mid-Range,PrimeLine
+PRD-0571,2.7586206896551726,1.5170773404069626,87,JBL Smartphones V3,Electronics,Smartphones,1892.26,Mid-Range,Al Futtaim Trading
+PRD-0572,2.574712643678161,1.4029220660617363,87,HP Laptops V6,Electronics,Laptops,4137.27,Premium,Atlas Logistics
+PRD-0573,2.423076923076923,1.4903954915654845,78,Lenovo Tablets V12,Electronics,Tablets,2877.74,Mid-Range,NovaTrade
+PRD-0574,2.4719101123595504,1.581784720156098,89,OnePlus Headphones V9,Electronics,Headphones,4233.35,Premium,Direct Import
+PRD-0575,2.392405063291139,1.4089250450389958,79,Huawei Cameras V13,Electronics,Cameras,2633.67,Mid-Range,NovaTrade
+PRD-0576,2.4698795180722892,1.3910633710871163,83,HP Smart Watches V8,Electronics,Smart Watches,1363.58,Mid-Range,GCC Distributors
+PRD-0577,2.654320987654321,1.7259815600634358,81,OnePlus Speakers V13,Electronics,Speakers,248.29,Budget,PrimeLine
+PRD-0578,1.9864864864864864,1.0401954932600144,74,Dell Chargers & Cables V2,Electronics,Chargers & Cables,2358.18,Mid-Range,MegaSource
+PRD-0579,2.9270833333333335,1.85951205635223,96,H&M Men's Clothing V16,Fashion,Men's Clothing,1040.46,Mid-Range,PrimeLine
+PRD-0580,3.391304347826087,2.059320925835817,92,Zara Women's Clothing V10,Fashion,Women's Clothing,1035.84,Mid-Range,Direct Import
+PRD-0581,3.2045454545454546,1.7885915020284895,88,Tommy Hilfiger Shoes V12,Fashion,Shoes,1263.86,Premium,NovaTrade
+PRD-0582,3.0869565217391304,1.7393454238831842,92,Mango Bags V12,Fashion,Bags,1228.39,Premium,NovaTrade
+PRD-0583,2.7204301075268815,1.7027189982230688,93,Ralph Lauren Accessories V8,Fashion,Accessories,423.69,Budget,PrimeLine
+PRD-0584,3.0795454545454546,1.9011284665129804,88,Ralph Lauren Jewellery V19,Fashion,Jewellery,793.03,Mid-Range,MegaSource
+PRD-0585,2.8131868131868134,1.8252067640077747,91,Crate&Barrel Kitchen Appliances V2,Home Essentials,Kitchen Appliances,2330.23,Premium,Atlas Logistics
+PRD-0586,2.4871794871794872,1.5010263998611926,78,Tefal Bedding V6,Home Essentials,Bedding,1918.54,Premium,GCC Distributors
+PRD-0587,2.6853932584269664,1.6895097837832989,89,Black+Decker Furniture V4,Home Essentials,Furniture,2842.54,Luxury,Falcon Traders
+PRD-0588,2.654320987654321,1.6059303676308672,81,Bosch Home Decor V4,Home Essentials,Home Decor,50.65,Budget,PrimeLine
+PRD-0589,2.4269662921348316,1.5142327824034898,89,Dyson Cleaning Supplies V1,Home Essentials,Cleaning Supplies,2970.52,Luxury,Falcon Traders
+PRD-0590,2.6551724137931036,1.5835461104373671,87,Philips Storage V8,Home Essentials,Storage,2975.25,Luxury,Atlas Logistics
+PRD-0591,2.3658536585365852,1.4530699312948991,82,Maybelline Skincare V14,Beauty,Skincare,465.39,Luxury,Orient Wholesale
+PRD-0592,2.8,1.804755622554715,85,Maybelline Haircare V9,Beauty,Haircare,106.86,Budget,Falcon Traders
+PRD-0593,2.5595238095238093,1.4673243453190692,84,Clinique Makeup V16,Beauty,Makeup,380.63,Premium,NovaTrade
+PRD-0594,2.168539325842697,1.150454011725369,89,MAC Fragrances V15,Beauty,Fragrances,118.04,Budget,GCC Distributors
+PRD-0595,2.45,1.2718968193164655,80,Olay Personal Care V1,Beauty,Personal Care,444.02,Luxury,MegaSource
+PRD-0596,2.488372093023256,1.2992684461696273,86,Almarai Beverages V17,Groceries,Beverages,147.29,Premium,Gulf Supply Co
+PRD-0597,2.3461538461538463,1.2255602808503554,78,KDD Snacks V14,Groceries,Snacks,38.8,Budget,Gulf Supply Co
+PRD-0598,2.253012048192771,1.488520082645322,83,Americana Pantry Staples V16,Groceries,Pantry Staples,89.6,Mid-Range,PrimeLine
+PRD-0599,2.8271604938271606,1.9286661417725344,81,Al Ain Fresh Produce V3,Groceries,Fresh Produce,118.38,Mid-Range,Atlas Logistics
+PRD-0600,2.1363636363636362,1.261105318706326,88,Nadec Dairy V11,Groceries,Dairy,114.31,Mid-Range,Direct Import
+PRD-0601,2.880952380952381,1.7174144331099888,84,Huawei Smartphones V5,Electronics,Smartphones,2905.44,Mid-Range,Orient Wholesale
+PRD-0602,2.6547619047619047,1.594372993948553,84,OnePlus Laptops V19,Electronics,Laptops,2994.49,Mid-Range,PrimeLine
+PRD-0603,2.4886363636363638,1.422272086921908,88,Huawei Tablets V7,Electronics,Tablets,3957.99,Premium,Falcon Traders
+PRD-0604,2.8734177215189876,1.6745997501706684,79,Dell Headphones V12,Electronics,Headphones,1238.35,Budget,NovaTrade
+PRD-0605,2.6626506024096384,1.5002203775814436,83,Lenovo Cameras V10,Electronics,Cameras,1130.39,Budget,Direct Import
+PRD-0606,2.4430379746835444,1.5253989427152725,79,Samsung Smart Watches V8,Electronics,Smart Watches,428.38,Budget,NovaTrade
+PRD-0607,2.2911392405063293,1.6420117331022852,79,Samsung Speakers V6,Electronics,Speakers,2808.69,Mid-Range,Al Futtaim Trading
+PRD-0608,2.7974683544303796,1.9766570253285194,79,JBL Chargers & Cables V17,Electronics,Chargers & Cables,4051.61,Premium,Direct Import
+PRD-0609,3.1333333333333333,2.188837873382827,90,Ralph Lauren Men's Clothing V2,Fashion,Men's Clothing,1867.13,Luxury,Falcon Traders
+PRD-0610,3.4456521739130435,2.129665559230145,92,Puma Women's Clothing V18,Fashion,Women's Clothing,644.25,Mid-Range,GCC Distributors
+PRD-0611,3.152173913043478,2.0215040783170966,92,Adidas Shoes V15,Fashion,Shoes,1137.51,Mid-Range,Al Futtaim Trading
+PRD-0612,3.7613636363636362,2.5005485291648437,88,Nike Bags V16,Fashion,Bags,181.3,Budget,Atlas Logistics
+PRD-0613,3.3908045977011496,1.7872697239155388,87,Ralph Lauren Accessories V14,Fashion,Accessories,1235.31,Premium,Direct Import
+PRD-0614,2.905263157894737,1.896658226990619,95,Adidas Jewellery V4,Fashion,Jewellery,1125.97,Mid-Range,Falcon Traders
+PRD-0615,2.8620689655172415,2.0469626608034,87,Dyson Kitchen Appliances V11,Home Essentials,Kitchen Appliances,1564.46,Mid-Range,Orient Wholesale
+PRD-0616,3.011904761904762,1.9848464941345607,84,KitchenAid Bedding V19,Home Essentials,Bedding,676.93,Budget,PrimeLine
+PRD-0617,3.070588235294118,2.1755581401765656,85,Philips Furniture V7,Home Essentials,Furniture,963.43,Mid-Range,GCC Distributors
+PRD-0618,3.4814814814814814,2.253392504154076,81,Tefal Home Decor V6,Home Essentials,Home Decor,2682.91,Luxury,Atlas Logistics
+PRD-0619,2.3058823529411763,1.3003985598907075,85,Philips Cleaning Supplies V18,Home Essentials,Cleaning Supplies,726.69,Budget,Atlas Logistics
+PRD-0620,2.5172413793103448,1.6695777837352357,87,Philips Storage V16,Home Essentials,Storage,1552.0,Mid-Range,Atlas Logistics
+PRD-0621,2.4367816091954024,1.4603372454181673,87,MAC Skincare V19,Beauty,Skincare,416.82,Premium,Direct Import
+PRD-0622,2.576923076923077,1.558547698683274,78,Nivea Haircare V16,Beauty,Haircare,412.91,Premium,PrimeLine
+PRD-0623,2.6,1.6350589351821503,80,MAC Makeup V9,Beauty,Makeup,498.85,Luxury,Orient Wholesale
+PRD-0624,2.506172839506173,1.4241089915287688,81,Olay Fragrances V15,Beauty,Fragrances,46.86,Budget,Gulf Supply Co
+PRD-0625,2.3896103896103895,1.349033222600581,77,Olay Personal Care V10,Beauty,Personal Care,217.34,Mid-Range,Orient Wholesale
+PRD-0626,2.25,1.3251505938517112,84,KDD Beverages V14,Groceries,Beverages,81.66,Mid-Range,Al Futtaim Trading
+PRD-0627,2.658536585365854,1.573072107905317,82,Al Ain Snacks V7,Groceries,Snacks,70.45,Mid-Range,PrimeLine
+PRD-0628,2.896103896103896,1.8395109160089809,77,Almarai Pantry Staples V10,Groceries,Pantry Staples,50.14,Budget,GCC Distributors
+PRD-0629,2.5647058823529414,1.809018800236151,85,KDD Fresh Produce V10,Groceries,Fresh Produce,46.67,Budget,Gulf Supply Co
+PRD-0630,2.6588235294117646,1.8031252048046138,85,Americana Dairy V15,Groceries,Dairy,6.22,Budget,Atlas Logistics
+PRD-0631,2.550561797752809,1.651522960750967,89,Lenovo Smartphones V17,Electronics,Smartphones,703.23,Budget,NovaTrade
+PRD-0632,2.4482758620689653,1.49229510057538,87,JBL Laptops V16,Electronics,Laptops,1333.97,Mid-Range,Gulf Supply Co
+PRD-0633,2.7411764705882353,1.5287167134286088,85,Xiaomi Tablets V5,Electronics,Tablets,300.27,Budget,Al Futtaim Trading
+PRD-0634,2.5584415584415585,1.609948564833071,77,LG Headphones V10,Electronics,Headphones,3484.34,Premium,Direct Import
+PRD-0635,2.6835443037974684,1.864267944573916,79,Dell Cameras V16,Electronics,Cameras,3812.8,Premium,GCC Distributors
+PRD-0636,2.4352941176470586,1.4916199153902432,85,Dell Smart Watches V2,Electronics,Smart Watches,4145.41,Premium,MegaSource
+PRD-0637,2.6578947368421053,1.4926721593968972,76,LG Speakers V6,Electronics,Speakers,4436.13,Luxury,Gulf Supply Co
+PRD-0638,2.6962025316455698,1.5471597664980925,79,Bose Chargers & Cables V18,Electronics,Chargers & Cables,748.48,Budget,Direct Import
+PRD-0639,2.731958762886598,1.4826458888133471,97,Adidas Men's Clothing V2,Fashion,Men's Clothing,1323.08,Premium,Falcon Traders
+PRD-0640,3.6941176470588237,2.1658800554430124,85,Mango Women's Clothing V10,Fashion,Women's Clothing,337.72,Budget,Al Futtaim Trading
+PRD-0641,3.3666666666666667,1.7954374134505433,90,Mango Shoes V10,Fashion,Shoes,1028.95,Mid-Range,GCC Distributors
+PRD-0642,3.3118279569892475,1.6938411109693583,93,H&M Bags V7,Fashion,Bags,680.66,Mid-Range,Direct Import
+PRD-0643,2.956043956043956,1.6793655409911865,91,Ralph Lauren Accessories V2,Fashion,Accessories,1651.85,Premium,Falcon Traders
+PRD-0644,3.5454545454545454,2.028016929065634,88,Ralph Lauren Jewellery V8,Fashion,Jewellery,1037.93,Mid-Range,GCC Distributors
+PRD-0645,2.731707317073171,1.6028430026228115,82,Tefal Kitchen Appliances V2,Home Essentials,Kitchen Appliances,2892.19,Luxury,NovaTrade
+PRD-0646,2.8354430379746836,1.572441998822992,79,Crate&Barrel Bedding V6,Home Essentials,Bedding,36.11,Budget,Orient Wholesale
+PRD-0647,2.654320987654321,1.4418780620007408,81,Crate&Barrel Furniture V10,Home Essentials,Furniture,694.29,Budget,Direct Import
+PRD-0648,2.511111111111111,1.392148484625811,90,Black+Decker Home Decor V18,Home Essentials,Home Decor,410.3,Budget,Orient Wholesale
+PRD-0649,2.7241379310344827,1.5677687831749918,87,Crate&Barrel Cleaning Supplies V9,Home Essentials,Cleaning Supplies,1037.13,Mid-Range,Falcon Traders
+PRD-0650,2.872340425531915,1.9020873794317037,94,Crate&Barrel Storage V2,Home Essentials,Storage,2424.14,Premium,NovaTrade
+PRD-0651,2.5402298850574714,1.6052573343015928,87,MAC Skincare V2,Beauty,Skincare,280.85,Mid-Range,Direct Import
+PRD-0652,2.67816091954023,1.6030077316586104,87,Clinique Haircare V14,Beauty,Haircare,288.5,Mid-Range,Direct Import
+PRD-0653,2.625,1.6281468204573928,88,Maybelline Makeup V4,Beauty,Makeup,76.83,Budget,Gulf Supply Co
+PRD-0654,2.5365853658536586,1.4923270580466799,82,Nivea Fragrances V1,Beauty,Fragrances,269.85,Mid-Range,Gulf Supply Co
+PRD-0655,2.763157894736842,1.422377549997483,76,Clinique Personal Care V5,Beauty,Personal Care,473.77,Luxury,Gulf Supply Co
+PRD-0656,2.3736263736263736,1.2440824521474243,91,Lacnor Beverages V14,Groceries,Beverages,128.57,Premium,MegaSource
+PRD-0657,2.3902439024390243,1.4294615887124553,82,Al Ain Snacks V12,Groceries,Snacks,68.09,Mid-Range,NovaTrade
+PRD-0658,2.533333333333333,1.6159319153529275,90,Almarai Pantry Staples V13,Groceries,Pantry Staples,94.83,Mid-Range,Gulf Supply Co
+PRD-0659,2.7857142857142856,1.5682960484860866,84,Americana Fresh Produce V8,Groceries,Fresh Produce,147.14,Premium,Gulf Supply Co
+PRD-0660,2.5568181818181817,1.5151188606721493,88,Nestle Dairy V2,Groceries,Dairy,180.26,Luxury,Direct Import
+PRD-0661,2.55,1.621844550761707,80,Xiaomi Smartphones V11,Electronics,Smartphones,1167.35,Budget,PrimeLine
+PRD-0662,2.7058823529411766,1.6170485269080057,85,HP Laptops V3,Electronics,Laptops,2248.31,Mid-Range,Gulf Supply Co
+PRD-0663,2.475609756097561,1.3261436690701178,82,Sony Tablets V6,Electronics,Tablets,4071.75,Premium,Atlas Logistics
+PRD-0664,2.4819277108433737,1.6701208206851856,83,Sony Headphones V12,Electronics,Headphones,1855.12,Mid-Range,Gulf Supply Co
+PRD-0665,2.5681818181818183,1.7273689683356794,88,LG Cameras V13,Electronics,Cameras,3779.69,Premium,Orient Wholesale
+PRD-0666,2.658536585365854,1.5809007605458254,82,HP Smart Watches V11,Electronics,Smart Watches,1572.27,Mid-Range,Al Futtaim Trading
+PRD-0667,2.8636363636363638,1.63427243597398,88,JBL Speakers V19,Electronics,Speakers,671.47,Budget,PrimeLine
+PRD-0668,2.7848101265822787,1.5580303647015468,79,Sony Chargers & Cables V10,Electronics,Chargers & Cables,2948.66,Mid-Range,MegaSource
+PRD-0669,3.0760869565217392,1.71761203804427,92,H&M Men's Clothing V1,Fashion,Men's Clothing,1011.32,Mid-Range,Al Futtaim Trading
+PRD-0670,2.956989247311828,1.9666456683057403,93,Ralph Lauren Women's Clothing V7,Fashion,Women's Clothing,1103.2,Mid-Range,PrimeLine
+PRD-0671,3.154639175257732,2.048069244158014,97,Adidas Shoes V5,Fashion,Shoes,404.17,Budget,Direct Import
+PRD-0672,3.3260869565217392,2.0971393160772105,92,Ralph Lauren Bags V4,Fashion,Bags,1850.49,Luxury,NovaTrade
+PRD-0673,3.4948453608247423,2.4921698683919926,97,Tommy Hilfiger Accessories V18,Fashion,Accessories,924.74,Mid-Range,Orient Wholesale
+PRD-0674,3.1555555555555554,2.171889412579381,90,Aldo Jewellery V4,Fashion,Jewellery,1637.07,Premium,Al Futtaim Trading
+PRD-0675,2.6705882352941175,1.628527199753242,85,Black+Decker Kitchen Appliances V6,Home Essentials,Kitchen Appliances,1507.92,Mid-Range,Falcon Traders
+PRD-0676,2.865168539325843,1.8780491040387621,89,Tefal Bedding V6,Home Essentials,Bedding,1985.88,Premium,PrimeLine
+PRD-0677,2.5952380952380953,1.4898778766080012,84,IKEA Furniture V7,Home Essentials,Furniture,2822.7,Luxury,GCC Distributors
+PRD-0678,2.9680851063829787,1.8633541710776749,94,Black+Decker Home Decor V2,Home Essentials,Home Decor,2607.14,Luxury,Gulf Supply Co
+PRD-0679,2.264367816091954,1.2148286329043472,87,IKEA Cleaning Supplies V9,Home Essentials,Cleaning Supplies,1867.51,Premium,Al Futtaim Trading
+PRD-0680,2.8705882352941177,1.7167815631507197,85,Crate&Barrel Storage V11,Home Essentials,Storage,1049.53,Mid-Range,Orient Wholesale
+PRD-0681,2.4936708860759493,1.6002677478017022,79,Maybelline Skincare V4,Beauty,Skincare,98.46,Budget,Direct Import
+PRD-0682,2.63855421686747,1.5026668427556946,83,L'Oreal Haircare V11,Beauty,Haircare,268.98,Mid-Range,GCC Distributors
+PRD-0683,2.7037037037037037,1.6312912404322872,81,Clinique Makeup V13,Beauty,Makeup,394.98,Premium,MegaSource
+PRD-0684,2.9146341463414633,1.8539328867165774,82,Nivea Fragrances V5,Beauty,Fragrances,307.62,Premium,GCC Distributors
+PRD-0685,2.4457831325301207,1.3182861383777227,83,Dove Personal Care V7,Beauty,Personal Care,20.09,Budget,Orient Wholesale
+PRD-0686,2.5301204819277108,1.6772316723899705,83,KDD Beverages V15,Groceries,Beverages,21.8,Budget,GCC Distributors
+PRD-0687,2.4430379746835444,1.4119166409896646,79,Al Ain Snacks V12,Groceries,Snacks,9.7,Budget,MegaSource
+PRD-0688,2.5526315789473686,1.6524304269134826,76,Lacnor Pantry Staples V11,Groceries,Pantry Staples,181.58,Luxury,Gulf Supply Co
+PRD-0689,2.6493506493506493,1.644498273880403,77,Nestle Fresh Produce V6,Groceries,Fresh Produce,119.66,Mid-Range,Falcon Traders
+PRD-0690,2.857142857142857,1.777658248037523,84,Almarai Dairy V16,Groceries,Dairy,91.85,Mid-Range,PrimeLine
+PRD-0691,2.855421686746988,1.7952004448208356,83,Xiaomi Smartphones V5,Electronics,Smartphones,2104.87,Mid-Range,PrimeLine
+PRD-0692,2.4805194805194803,1.6670995108933293,77,Dell Laptops V7,Electronics,Laptops,3830.28,Premium,Falcon Traders
+PRD-0693,2.3820224719101124,1.4577817673806517,89,Lenovo Tablets V6,Electronics,Tablets,2237.08,Mid-Range,MegaSource
+PRD-0694,2.4352941176470586,1.417971881845011,85,Sony Headphones V15,Electronics,Headphones,4423.65,Luxury,Gulf Supply Co
+PRD-0695,2.7126436781609193,1.45400846081326,87,Sony Cameras V9,Electronics,Cameras,357.11,Budget,Direct Import
+PRD-0696,2.7848101265822787,1.7370095587174021,79,Bose Smart Watches V17,Electronics,Smart Watches,4591.84,Luxury,Direct Import
+PRD-0697,2.763157894736842,1.7878733814423702,76,Xiaomi Speakers V18,Electronics,Speakers,275.65,Budget,Orient Wholesale
+PRD-0698,2.5783132530120483,1.3445507176686164,83,Samsung Chargers & Cables V9,Electronics,Chargers & Cables,3992.6,Premium,Gulf Supply Co
+PRD-0699,3.1176470588235294,1.815356220493078,85,Mango Men's Clothing V13,Fashion,Men's Clothing,146.44,Budget,GCC Distributors
+PRD-0700,3.043956043956044,1.931677957471103,91,Mango Women's Clothing V15,Fashion,Women's Clothing,139.17,Budget,Orient Wholesale
+PRD-0701,3.010869565217391,1.9583271916084948,92,Ralph Lauren Shoes V13,Fashion,Shoes,1316.36,Premium,Direct Import
+PRD-0702,3.488888888888889,1.8916994585420246,90,Mango Bags V10,Fashion,Bags,130.42,Budget,PrimeLine
+PRD-0703,3.4065934065934065,2.08154868615772,91,H&M Accessories V11,Fashion,Accessories,684.01,Mid-Range,Al Futtaim Trading
+PRD-0704,3.5168539325842696,1.9430082086487446,89,Nike Jewellery V13,Fashion,Jewellery,670.1,Mid-Range,Atlas Logistics
+PRD-0705,2.8045977011494254,1.590956129514942,87,IKEA Kitchen Appliances V1,Home Essentials,Kitchen Appliances,1899.54,Premium,Al Futtaim Trading
+PRD-0706,2.7738095238095237,1.971796260621817,84,Dyson Bedding V5,Home Essentials,Bedding,2416.41,Premium,Falcon Traders
+PRD-0707,2.432098765432099,1.731605263945411,81,Tefal Furniture V16,Home Essentials,Furniture,437.16,Budget,Al Futtaim Trading
+PRD-0708,2.75,1.678173131783775,84,Dyson Home Decor V8,Home Essentials,Home Decor,2982.36,Luxury,Direct Import
+PRD-0709,2.8823529411764706,1.5615298108393754,85,IKEA Cleaning Supplies V13,Home Essentials,Cleaning Supplies,1239.07,Mid-Range,GCC Distributors
+PRD-0710,2.9358974358974357,1.622405970218654,78,KitchenAid Storage V13,Home Essentials,Storage,746.53,Budget,GCC Distributors
+PRD-0711,2.6375,1.6477353081031003,80,Estee Lauder Skincare V6,Beauty,Skincare,375.0,Premium,Orient Wholesale
+PRD-0712,2.5454545454545454,1.419279418220967,77,Dove Haircare V16,Beauty,Haircare,290.18,Mid-Range,NovaTrade
+PRD-0713,2.425,1.5325580501942464,80,Olay Makeup V18,Beauty,Makeup,168.89,Mid-Range,Orient Wholesale
+PRD-0714,2.4457831325301207,1.5161972010246378,83,Nivea Fragrances V11,Beauty,Fragrances,455.39,Luxury,GCC Distributors
+PRD-0715,2.402439024390244,1.4303565652114438,82,Estee Lauder Personal Care V3,Beauty,Personal Care,77.37,Budget,NovaTrade
+PRD-0716,2.55,1.4133182070681676,80,Al Ain Beverages V2,Groceries,Beverages,58.73,Mid-Range,Orient Wholesale
+PRD-0717,2.4177215189873418,1.4902038660799783,79,Al Rawabi Snacks V10,Groceries,Snacks,121.4,Mid-Range,Al Futtaim Trading
+PRD-0718,2.383720930232558,1.1393352515047874,86,Almarai Pantry Staples V13,Groceries,Pantry Staples,57.42,Mid-Range,MegaSource
+PRD-0719,2.238095238095238,1.4363528748820293,84,Lacnor Fresh Produce V18,Groceries,Fresh Produce,88.17,Mid-Range,Atlas Logistics
+PRD-0720,2.5,1.378404875209022,86,Al Ain Dairy V8,Groceries,Dairy,75.27,Mid-Range,Orient Wholesale
+PRD-0721,2.5844155844155843,1.5923389726953416,77,Bose Smartphones V18,Electronics,Smartphones,1503.0,Mid-Range,GCC Distributors
+PRD-0722,2.4,1.4205553590374043,90,LG Laptops V9,Electronics,Laptops,4984.9,Luxury,Atlas Logistics
+PRD-0723,2.534090909090909,1.5753041205114375,88,Sony Tablets V9,Electronics,Tablets,293.64,Budget,Gulf Supply Co
+PRD-0724,2.6375,1.624525247104831,80,Lenovo Headphones V8,Electronics,Headphones,1597.36,Mid-Range,PrimeLine
+PRD-0725,2.4761904761904763,1.60177755533522,84,Dell Cameras V18,Electronics,Cameras,4675.99,Luxury,Gulf Supply Co
+PRD-0726,2.48,1.5627418731710498,75,Xiaomi Smart Watches V13,Electronics,Smart Watches,319.61,Budget,Falcon Traders
+PRD-0727,2.7349397590361444,1.7880657034184748,83,Lenovo Speakers V5,Electronics,Speakers,3178.5,Premium,Al Futtaim Trading
+PRD-0728,2.45,1.5903188120784564,80,HP Chargers & Cables V16,Electronics,Chargers & Cables,2056.36,Mid-Range,Atlas Logistics
+PRD-0729,3.1868131868131866,1.6727362009732432,91,Mango Men's Clothing V19,Fashion,Men's Clothing,759.36,Mid-Range,MegaSource
+PRD-0730,3.2857142857142856,1.9509867263385485,91,Adidas Women's Clothing V16,Fashion,Women's Clothing,772.05,Mid-Range,MegaSource
+PRD-0731,3.0588235294117645,1.866706682244164,85,Ralph Lauren Shoes V13,Fashion,Shoes,1630.41,Premium,PrimeLine
+PRD-0732,3.2967032967032965,1.876725904893978,91,Aldo Bags V6,Fashion,Bags,1536.36,Premium,Orient Wholesale
+PRD-0733,2.932584269662921,2.021462976124137,89,Tommy Hilfiger Accessories V3,Fashion,Accessories,1016.14,Mid-Range,MegaSource
+PRD-0734,3.651685393258427,2.1431769302704127,89,Nike Jewellery V7,Fashion,Jewellery,1906.2,Luxury,Atlas Logistics
+PRD-0735,2.7777777777777777,1.8027756377319946,81,Tefal Kitchen Appliances V4,Home Essentials,Kitchen Appliances,2838.33,Luxury,Al Futtaim Trading
+PRD-0736,3.116279069767442,1.8241426972765478,86,Tefal Bedding V1,Home Essentials,Bedding,1922.28,Premium,MegaSource
+PRD-0737,2.8,1.7494782528809472,90,KitchenAid Furniture V4,Home Essentials,Furniture,1162.52,Mid-Range,Direct Import
+PRD-0738,3.0357142857142856,1.696533876612033,84,IKEA Home Decor V5,Home Essentials,Home Decor,937.46,Mid-Range,Al Futtaim Trading
+PRD-0739,2.896551724137931,1.6069216762046292,87,Dyson Cleaning Supplies V17,Home Essentials,Cleaning Supplies,2802.92,Luxury,Atlas Logistics
+PRD-0740,2.5609756097560976,1.5079833723385758,82,Dyson Storage V18,Home Essentials,Storage,355.52,Budget,MegaSource
+PRD-0741,2.876543209876543,1.7915266956522218,81,Maybelline Skincare V17,Beauty,Skincare,321.22,Premium,NovaTrade
+PRD-0742,2.4096385542168677,1.2691090073913223,83,Maybelline Haircare V2,Beauty,Haircare,194.03,Mid-Range,GCC Distributors
+PRD-0743,2.9761904761904763,1.6931911162219053,84,Nivea Makeup V2,Beauty,Makeup,239.36,Mid-Range,NovaTrade
+PRD-0744,2.4878048780487805,1.6272669083733684,82,Dove Fragrances V3,Beauty,Fragrances,336.63,Premium,Direct Import
+PRD-0745,2.7294117647058824,1.8020374401144477,85,Maybelline Personal Care V4,Beauty,Personal Care,329.64,Premium,Direct Import
+PRD-0746,2.586206896551724,1.6250346982909498,87,Americana Beverages V5,Groceries,Beverages,67.57,Mid-Range,Direct Import
+PRD-0747,2.721518987341772,1.640330711345605,79,Al Ain Snacks V2,Groceries,Snacks,5.32,Budget,Orient Wholesale
+PRD-0748,2.358974358974359,1.4322297480788662,78,Nestle Pantry Staples V6,Groceries,Pantry Staples,183.43,Luxury,NovaTrade
+PRD-0749,2.263157894736842,1.2687886196697655,76,Nadec Fresh Produce V11,Groceries,Fresh Produce,145.94,Premium,NovaTrade
+PRD-0750,2.7411764705882353,1.8070822389939523,85,Al Ain Dairy V6,Groceries,Dairy,50.73,Budget,GCC Distributors
+PRD-0751,2.259259259259259,1.2725739445880715,81,Lenovo Smartphones V13,Electronics,Smartphones,3763.79,Premium,NovaTrade
+PRD-0752,2.546511627906977,1.6496486381272124,86,Dell Laptops V15,Electronics,Laptops,3448.24,Premium,GCC Distributors
+PRD-0753,2.4375,1.7199039566944325,80,Lenovo Tablets V8,Electronics,Tablets,3374.36,Premium,MegaSource
+PRD-0754,2.5925925925925926,1.4897799986724363,81,HP Headphones V18,Electronics,Headphones,3923.38,Premium,Direct Import
+PRD-0755,2.63953488372093,1.658580475251791,86,Huawei Cameras V6,Electronics,Cameras,1760.62,Mid-Range,Atlas Logistics
+PRD-0756,2.432098765432099,1.5242889457460014,81,Samsung Smart Watches V15,Electronics,Smart Watches,4759.41,Luxury,PrimeLine
+PRD-0757,2.3793103448275863,1.4161968338947808,87,Sony Speakers V11,Electronics,Speakers,2169.37,Mid-Range,Gulf Supply Co
+PRD-0758,2.465909090909091,1.6396583863184588,88,Sony Chargers & Cables V16,Electronics,Chargers & Cables,1684.27,Mid-Range,GCC Distributors
+PRD-0759,3.2111111111111112,1.7641526880110827,90,Tommy Hilfiger Men's Clothing V3,Fashion,Men's Clothing,1987.75,Luxury,Atlas Logistics
+PRD-0760,3.24468085106383,1.9657616117558692,94,Tommy Hilfiger Women's Clothing V1,Fashion,Women's Clothing,273.98,Budget,Gulf Supply Co
+PRD-0761,3.221052631578947,2.011556755924831,95,Puma Shoes V8,Fashion,Shoes,1102.92,Mid-Range,Falcon Traders
+PRD-0762,2.89247311827957,1.6182543304665884,93,Zara Bags V7,Fashion,Bags,1677.75,Premium,Direct Import
+PRD-0763,3.4318181818181817,1.81814263280658,88,Tommy Hilfiger Accessories V7,Fashion,Accessories,1022.31,Mid-Range,Al Futtaim Trading
+PRD-0764,3.5384615384615383,2.217644858391153,91,H&M Jewellery V12,Fashion,Jewellery,360.11,Budget,MegaSource
+PRD-0765,2.5595238095238093,1.4424810493519595,84,Black+Decker Kitchen Appliances V19,Home Essentials,Kitchen Appliances,2223.62,Premium,GCC Distributors
+PRD-0766,2.9634146341463414,1.8151973123454543,82,Black+Decker Bedding V13,Home Essentials,Bedding,1252.28,Mid-Range,PrimeLine
+PRD-0767,2.4482758620689653,1.7033388599607673,87,KitchenAid Furniture V1,Home Essentials,Furniture,2861.83,Luxury,PrimeLine
+PRD-0768,2.7674418604651163,1.500387546835042,86,Black+Decker Home Decor V3,Home Essentials,Home Decor,1157.22,Mid-Range,Al Futtaim Trading
+PRD-0769,2.425,1.490688397598296,80,KitchenAid Cleaning Supplies V7,Home Essentials,Cleaning Supplies,1907.12,Premium,Orient Wholesale
+PRD-0770,2.891304347826087,1.883744935833297,92,IKEA Storage V7,Home Essentials,Storage,1694.35,Mid-Range,Falcon Traders
+PRD-0771,2.282051282051282,1.5365455935221577,78,Olay Skincare V10,Beauty,Skincare,415.03,Premium,Al Futtaim Trading
+PRD-0772,2.325301204819277,1.220839712366539,83,MAC Haircare V15,Beauty,Haircare,326.76,Premium,NovaTrade
+PRD-0773,2.6853932584269664,1.5782290536747596,89,Maybelline Makeup V1,Beauty,Makeup,244.17,Mid-Range,Falcon Traders
+PRD-0774,2.7088607594936707,1.4335888150442329,79,The Ordinary Fragrances V9,Beauty,Fragrances,310.76,Premium,Atlas Logistics
+PRD-0775,2.1604938271604937,1.156036224815823,81,Estee Lauder Personal Care V9,Beauty,Personal Care,115.42,Budget,Gulf Supply Co
+PRD-0776,2.6219512195121952,1.5996932105755337,82,Almarai Beverages V11,Groceries,Beverages,26.74,Budget,Direct Import
+PRD-0777,2.551282051282051,1.2550928552334586,78,Lacnor Snacks V17,Groceries,Snacks,91.54,Mid-Range,Orient Wholesale
+PRD-0778,2.5930232558139537,1.6260953374607616,86,KDD Pantry Staples V15,Groceries,Pantry Staples,153.17,Premium,Orient Wholesale
+PRD-0779,2.367088607594937,1.3883878789100859,79,Lacnor Fresh Produce V14,Groceries,Fresh Produce,55.13,Mid-Range,NovaTrade
+PRD-0780,2.6136363636363638,1.441836458131025,88,Nadec Dairy V10,Groceries,Dairy,166.73,Premium,Al Futtaim Trading
+PRD-0781,2.4941176470588236,1.4769944499022387,85,Samsung Smartphones V3,Electronics,Smartphones,1531.2,Mid-Range,Atlas Logistics
+PRD-0782,2.4146341463414633,1.547209511315792,82,LG Laptops V14,Electronics,Laptops,3966.86,Premium,Gulf Supply Co
+PRD-0783,2.4125,1.5645903738597795,80,JBL Tablets V8,Electronics,Tablets,4232.95,Premium,PrimeLine
+PRD-0784,2.7710843373493974,1.8234602673102056,83,Xiaomi Headphones V9,Electronics,Headphones,3115.06,Premium,Falcon Traders
+PRD-0785,3.0,1.7556631058310905,86,Huawei Cameras V4,Electronics,Cameras,3002.35,Mid-Range,Falcon Traders
+PRD-0786,2.511627906976744,1.5773707538850974,86,OnePlus Smart Watches V12,Electronics,Smart Watches,3085.1,Premium,Falcon Traders
+PRD-0787,2.7466666666666666,1.6282417422395146,75,Xiaomi Speakers V16,Electronics,Speakers,2701.39,Mid-Range,Gulf Supply Co
+PRD-0788,2.625,1.6564029962771585,80,JBL Chargers & Cables V13,Electronics,Chargers & Cables,244.36,Budget,PrimeLine
+PRD-0789,3.4270833333333335,1.7636373398935128,96,Zara Men's Clothing V12,Fashion,Men's Clothing,1683.03,Premium,Atlas Logistics
+PRD-0790,3.2526315789473683,2.0104430603705636,95,H&M Women's Clothing V2,Fashion,Women's Clothing,1715.44,Luxury,MegaSource
+PRD-0791,2.90625,1.7715775010157653,96,Adidas Shoes V8,Fashion,Shoes,265.18,Budget,PrimeLine
+PRD-0792,3.4444444444444446,1.9949999921776977,90,Nike Bags V5,Fashion,Bags,699.81,Mid-Range,PrimeLine
+PRD-0793,3.32183908045977,1.9677294959299239,87,Puma Accessories V9,Fashion,Accessories,388.18,Budget,Al Futtaim Trading
+PRD-0794,2.967032967032967,1.6428332535291275,91,Levi's Jewellery V11,Fashion,Jewellery,447.14,Budget,MegaSource
+PRD-0795,2.2888888888888888,1.3260098500188702,90,Crate&Barrel Kitchen Appliances V6,Home Essentials,Kitchen Appliances,2787.22,Luxury,PrimeLine
+PRD-0796,2.5595238095238093,1.4256783671835633,84,Black+Decker Bedding V17,Home Essentials,Bedding,1606.02,Mid-Range,Al Futtaim Trading
+PRD-0797,2.6704545454545454,1.5589680561862025,88,Black+Decker Furniture V4,Home Essentials,Furniture,2438.48,Premium,GCC Distributors
+PRD-0798,2.9130434782608696,1.8790468352539482,92,Bosch Home Decor V2,Home Essentials,Home Decor,389.84,Budget,MegaSource
+PRD-0799,2.602272727272727,1.3522205894254233,88,Crate&Barrel Cleaning Supplies V8,Home Essentials,Cleaning Supplies,998.59,Mid-Range,Falcon Traders
+PRD-0800,2.7349397590361444,1.5067679620461545,83,Tefal Storage V16,Home Essentials,Storage,426.38,Budget,Atlas Logistics
+PRD-0801,2.3375,1.4226357246545203,80,Clinique Skincare V12,Beauty,Skincare,56.21,Budget,GCC Distributors
+PRD-0802,2.425,1.4563262257987961,80,Olay Haircare V6,Beauty,Haircare,448.3,Luxury,MegaSource
+PRD-0803,2.448717948717949,1.4473211788468359,78,Nivea Makeup V17,Beauty,Makeup,433.31,Luxury,Al Futtaim Trading
+PRD-0804,2.5402298850574714,1.7036526948524144,87,Maybelline Fragrances V8,Beauty,Fragrances,45.61,Budget,Direct Import
+PRD-0805,2.5443037974683542,1.5004056575783389,79,Estee Lauder Personal Care V12,Beauty,Personal Care,102.11,Budget,Falcon Traders
+PRD-0806,2.3095238095238093,1.6572308916810412,84,Nestle Beverages V10,Groceries,Beverages,54.79,Mid-Range,Falcon Traders
+PRD-0807,2.4556962025316458,1.2382521630687218,79,Almarai Snacks V1,Groceries,Snacks,28.25,Budget,Direct Import
+PRD-0808,2.371794871794872,1.3103878117245358,78,Nadec Pantry Staples V18,Groceries,Pantry Staples,125.26,Premium,Atlas Logistics
+PRD-0809,2.5128205128205128,1.5182319668049098,78,Al Rawabi Fresh Produce V2,Groceries,Fresh Produce,25.79,Budget,Falcon Traders
+PRD-0810,2.6341463414634148,1.461541509249072,82,Nadec Dairy V4,Groceries,Dairy,173.69,Luxury,Falcon Traders
+PRD-0811,2.6,1.4460771903692864,80,Sony Smartphones V12,Electronics,Smartphones,3441.61,Premium,Atlas Logistics
+PRD-0812,2.6296296296296298,1.646545204697129,81,Apple Laptops V5,Electronics,Laptops,328.31,Budget,Falcon Traders
+PRD-0813,2.2,1.2130245551630732,85,HP Tablets V12,Electronics,Tablets,1286.23,Budget,GCC Distributors
+PRD-0814,2.5357142857142856,1.3572334420353052,84,OnePlus Headphones V12,Electronics,Headphones,3730.0,Premium,GCC Distributors
+PRD-0815,2.3493975903614457,1.5728933641909977,83,Dell Cameras V9,Electronics,Cameras,2000.75,Mid-Range,Direct Import
+PRD-0816,2.607142857142857,1.5755500637689495,84,Dell Smart Watches V18,Electronics,Smart Watches,1000.18,Budget,Falcon Traders
+PRD-0817,2.13953488372093,1.2571002177998136,86,JBL Speakers V4,Electronics,Speakers,4548.69,Luxury,Direct Import
+PRD-0818,2.3875,1.4538795764384376,80,HP Chargers & Cables V5,Electronics,Chargers & Cables,2397.08,Mid-Range,PrimeLine
+PRD-0819,2.923076923076923,1.7141941367480926,91,Puma Men's Clothing V16,Fashion,Men's Clothing,953.06,Mid-Range,Gulf Supply Co
+PRD-0820,3.247311827956989,1.9596800647182773,93,Ralph Lauren Women's Clothing V5,Fashion,Women's Clothing,1143.87,Mid-Range,NovaTrade
+PRD-0821,3.0555555555555554,1.7948810552504249,90,Mango Shoes V2,Fashion,Shoes,1090.58,Mid-Range,PrimeLine
+PRD-0822,3.1122448979591835,1.9838661258729315,98,Aldo Bags V10,Fashion,Bags,991.59,Mid-Range,MegaSource
+PRD-0823,3.0,1.7131207221604825,93,Adidas Accessories V10,Fashion,Accessories,1268.15,Premium,Orient Wholesale
+PRD-0824,3.3666666666666667,1.9856224790260317,90,Levi's Jewellery V19,Fashion,Jewellery,641.31,Mid-Range,Falcon Traders
+PRD-0825,2.7126436781609193,1.764692778960844,87,Dyson Kitchen Appliances V9,Home Essentials,Kitchen Appliances,2864.57,Luxury,Direct Import
+PRD-0826,2.6626506024096384,1.5947865399920693,83,Philips Bedding V2,Home Essentials,Bedding,2227.79,Premium,Orient Wholesale
+PRD-0827,2.597938144329897,1.9560791662065609,97,Black+Decker Furniture V16,Home Essentials,Furniture,1193.39,Mid-Range,Gulf Supply Co
+PRD-0828,2.776470588235294,1.7208557574111567,85,Bosch Home Decor V17,Home Essentials,Home Decor,881.95,Mid-Range,Atlas Logistics
+PRD-0829,2.3292682926829267,1.3430652066644437,82,Tefal Cleaning Supplies V17,Home Essentials,Cleaning Supplies,1740.1,Mid-Range,Orient Wholesale
+PRD-0830,2.6626506024096384,1.4838735436369672,83,Dyson Storage V15,Home Essentials,Storage,1523.82,Mid-Range,Atlas Logistics
+PRD-0831,2.5875,1.9789637359877088,80,MAC Skincare V13,Beauty,Skincare,264.53,Mid-Range,Gulf Supply Co
+PRD-0832,2.4761904761904763,1.2845344238957803,84,Clinique Haircare V18,Beauty,Haircare,382.11,Premium,PrimeLine
+PRD-0833,2.913978494623656,1.6981826217824147,93,L'Oreal Makeup V15,Beauty,Makeup,68.91,Budget,PrimeLine
+PRD-0834,2.5609756097560976,1.5642421031996494,82,Dove Fragrances V13,Beauty,Fragrances,209.82,Mid-Range,Al Futtaim Trading
+PRD-0835,2.7848101265822787,1.3461329807814013,79,Maybelline Personal Care V7,Beauty,Personal Care,100.2,Budget,Orient Wholesale
+PRD-0836,2.308641975308642,1.4198765378426572,81,Al Ain Beverages V5,Groceries,Beverages,19.68,Budget,PrimeLine
+PRD-0837,2.488095238095238,1.6019118669186023,84,Nadec Snacks V19,Groceries,Snacks,94.06,Mid-Range,Direct Import
+PRD-0838,2.5375,1.449083079796289,80,Al Rawabi Pantry Staples V17,Groceries,Pantry Staples,29.31,Budget,Orient Wholesale
+PRD-0839,2.451219512195122,1.58037688132356,82,Almarai Fresh Produce V11,Groceries,Fresh Produce,156.02,Premium,Al Futtaim Trading
+PRD-0840,2.518987341772152,1.475098949255312,79,Al Ain Dairy V1,Groceries,Dairy,114.58,Mid-Range,NovaTrade
+PRD-0841,2.3209876543209877,1.2828402130996979,81,LG Smartphones V16,Electronics,Smartphones,2411.07,Mid-Range,Atlas Logistics
+PRD-0842,2.2465753424657535,1.3721518169750777,73,Lenovo Laptops V5,Electronics,Laptops,300.01,Budget,Atlas Logistics
+PRD-0843,2.5384615384615383,1.4919028875145415,78,Dell Tablets V3,Electronics,Tablets,2920.16,Mid-Range,Orient Wholesale
+PRD-0844,2.3536585365853657,1.3551178821622334,82,JBL Headphones V13,Electronics,Headphones,814.88,Budget,PrimeLine
+PRD-0845,2.5421686746987953,1.4922662812409553,83,LG Cameras V6,Electronics,Cameras,1616.46,Mid-Range,Al Futtaim Trading
+PRD-0846,2.369047619047619,1.5505907300648152,84,Dell Smart Watches V2,Electronics,Smart Watches,2875.73,Mid-Range,Al Futtaim Trading
+PRD-0847,2.438202247191011,1.5736109038809676,89,Sony Speakers V4,Electronics,Speakers,3414.54,Premium,Al Futtaim Trading
+PRD-0848,2.6363636363636362,1.5770029641720127,88,Samsung Chargers & Cables V7,Electronics,Chargers & Cables,1105.05,Budget,NovaTrade
+PRD-0849,3.075268817204301,2.0175133162632832,93,Tommy Hilfiger Men's Clothing V5,Fashion,Men's Clothing,829.12,Mid-Range,GCC Distributors
+PRD-0850,3.241758241758242,1.875814841257345,91,Aldo Women's Clothing V11,Fashion,Women's Clothing,1980.86,Luxury,Al Futtaim Trading
+PRD-0851,3.627659574468085,2.2670336952364543,94,Tommy Hilfiger Shoes V19,Fashion,Shoes,787.5,Mid-Range,Gulf Supply Co
+PRD-0852,2.8762886597938144,1.7215408067022095,97,Zara Bags V15,Fashion,Bags,399.38,Budget,PrimeLine
+PRD-0853,2.934065934065934,1.9482310939938299,91,Levi's Accessories V18,Fashion,Accessories,907.67,Mid-Range,Atlas Logistics
+PRD-0854,3.5625,2.009516831165353,96,Levi's Jewellery V18,Fashion,Jewellery,1853.88,Luxury,MegaSource
+PRD-0855,2.7142857142857144,1.5797775394055733,84,Tefal Kitchen Appliances V12,Home Essentials,Kitchen Appliances,1195.55,Mid-Range,GCC Distributors
+PRD-0856,2.6219512195121952,1.5919569749012583,82,Tefal Bedding V6,Home Essentials,Bedding,535.61,Budget,PrimeLine
+PRD-0857,2.78021978021978,1.8607178889533635,91,Dyson Furniture V5,Home Essentials,Furniture,2468.82,Premium,GCC Distributors
+PRD-0858,2.619047619047619,1.5746849897621475,84,Philips Home Decor V15,Home Essentials,Home Decor,942.22,Mid-Range,Falcon Traders
+PRD-0859,2.7126436781609193,1.584136812691962,87,IKEA Cleaning Supplies V18,Home Essentials,Cleaning Supplies,739.97,Budget,MegaSource
+PRD-0860,2.5402298850574714,1.5907040835498225,87,Bosch Storage V14,Home Essentials,Storage,2223.95,Premium,MegaSource
+PRD-0861,2.6973684210526314,1.743710502288001,76,Maybelline Skincare V3,Beauty,Skincare,217.43,Mid-Range,NovaTrade
+PRD-0862,2.4025974025974026,1.3304109007107567,77,Olay Haircare V17,Beauty,Haircare,138.18,Mid-Range,Gulf Supply Co
+PRD-0863,2.234567901234568,1.3348371149532778,81,Nivea Makeup V3,Beauty,Makeup,383.76,Premium,Al Futtaim Trading
+PRD-0864,2.5952380952380953,1.553224765300668,84,Clinique Fragrances V3,Beauty,Fragrances,132.2,Budget,Atlas Logistics
+PRD-0865,2.864864864864865,1.8080817377899245,74,The Ordinary Personal Care V17,Beauty,Personal Care,392.2,Premium,Orient Wholesale
+PRD-0866,2.5476190476190474,1.6236561591070662,84,Nadec Beverages V11,Groceries,Beverages,6.92,Budget,Falcon Traders
+PRD-0867,2.4805194805194803,1.3918029731477384,77,KDD Snacks V5,Groceries,Snacks,64.3,Mid-Range,Gulf Supply Co
+PRD-0868,2.5641025641025643,1.4996947186291778,78,Americana Pantry Staples V13,Groceries,Pantry Staples,197.54,Luxury,Atlas Logistics
+PRD-0869,2.5949367088607596,1.472125511491429,79,Nadec Fresh Produce V5,Groceries,Fresh Produce,35.49,Budget,Falcon Traders
+PRD-0870,2.6538461538461537,1.602165118498423,78,Nestle Dairy V10,Groceries,Dairy,145.83,Premium,Gulf Supply Co
+PRD-0871,2.340909090909091,1.2675105806660207,88,Apple Smartphones V9,Electronics,Smartphones,2250.91,Mid-Range,Gulf Supply Co
+PRD-0872,2.6184210526315788,1.4874327347315157,76,Bose Laptops V7,Electronics,Laptops,310.96,Budget,PrimeLine
+PRD-0873,2.4875,1.4407606113579405,80,Samsung Tablets V2,Electronics,Tablets,2302.62,Mid-Range,MegaSource
+PRD-0874,2.45,1.5002109556300427,80,LG Headphones V5,Electronics,Headphones,614.13,Budget,NovaTrade
+PRD-0875,2.4761904761904763,1.6315872268880842,84,LG Cameras V5,Electronics,Cameras,1364.51,Mid-Range,Al Futtaim Trading
+PRD-0876,2.4186046511627906,1.4987454854296507,86,Huawei Smart Watches V18,Electronics,Smart Watches,1362.31,Mid-Range,PrimeLine
+PRD-0877,2.4444444444444446,1.2942179105544787,81,Samsung Speakers V7,Electronics,Speakers,560.92,Budget,Gulf Supply Co
+PRD-0878,2.5568181818181817,1.6249346904326245,88,JBL Chargers & Cables V7,Electronics,Chargers & Cables,3233.37,Premium,Falcon Traders
+PRD-0879,3.2222222222222223,1.9359274859770186,90,Puma Men's Clothing V16,Fashion,Men's Clothing,293.06,Budget,Al Futtaim Trading
+PRD-0880,3.263157894736842,1.828908093707708,95,Mango Women's Clothing V19,Fashion,Women's Clothing,1866.73,Luxury,PrimeLine
+PRD-0881,2.9789473684210526,1.8158811668427164,95,Adidas Shoes V11,Fashion,Shoes,944.08,Mid-Range,NovaTrade
+PRD-0882,3.120879120879121,1.8186390811395503,91,Puma Bags V4,Fashion,Bags,833.55,Mid-Range,GCC Distributors
+PRD-0883,3.276595744680851,1.8103897003348401,94,Zara Accessories V19,Fashion,Accessories,1043.03,Mid-Range,GCC Distributors
+PRD-0884,3.1511627906976742,2.17751851135761,86,H&M Jewellery V5,Fashion,Jewellery,156.55,Budget,Orient Wholesale
+PRD-0885,2.689655172413793,1.6016731428276787,87,Philips Kitchen Appliances V17,Home Essentials,Kitchen Appliances,1401.59,Mid-Range,MegaSource
+PRD-0886,2.4404761904761907,1.442481049351959,84,Crate&Barrel Bedding V13,Home Essentials,Bedding,1092.98,Mid-Range,Falcon Traders
+PRD-0887,2.954022988505747,1.8918924079308297,87,Black+Decker Furniture V1,Home Essentials,Furniture,934.65,Mid-Range,Direct Import
+PRD-0888,2.9310344827586206,1.7373670499462608,87,Tefal Home Decor V11,Home Essentials,Home Decor,2611.69,Luxury,Direct Import
+PRD-0889,2.7564102564102564,1.9684913957034138,78,Philips Cleaning Supplies V11,Home Essentials,Cleaning Supplies,2018.88,Premium,Atlas Logistics
+PRD-0890,2.5730337078651684,1.3474524822911889,89,Crate&Barrel Storage V8,Home Essentials,Storage,1349.52,Mid-Range,Al Futtaim Trading
+PRD-0891,2.696629213483146,1.6124832231827915,89,Nivea Skincare V18,Beauty,Skincare,412.95,Premium,Orient Wholesale
+PRD-0892,2.5681818181818183,1.5146446383080345,88,The Ordinary Haircare V16,Beauty,Haircare,59.31,Budget,Gulf Supply Co
+PRD-0893,2.3295454545454546,1.319365843045512,88,Clinique Makeup V16,Beauty,Makeup,106.88,Budget,MegaSource
+PRD-0894,2.4025974025974026,1.4802181583499618,77,Nivea Fragrances V9,Beauty,Fragrances,113.38,Budget,Orient Wholesale
+PRD-0895,2.552941176470588,1.5000466846143183,85,Estee Lauder Personal Care V5,Beauty,Personal Care,483.78,Luxury,Falcon Traders
+PRD-0896,2.2439024390243905,1.5117725317967687,82,Americana Beverages V2,Groceries,Beverages,139.44,Premium,Orient Wholesale
+PRD-0897,2.3,1.2568798015096903,80,Almarai Snacks V3,Groceries,Snacks,172.43,Luxury,MegaSource
+PRD-0898,2.6707317073170733,1.4745150116980752,82,Lacnor Pantry Staples V18,Groceries,Pantry Staples,67.85,Mid-Range,PrimeLine
+PRD-0899,2.5753424657534247,1.48059492752799,73,Nadec Fresh Produce V17,Groceries,Fresh Produce,15.96,Budget,NovaTrade
+PRD-0900,2.278481012658228,1.2703392325125205,79,Lacnor Dairy V3,Groceries,Dairy,11.52,Budget,PrimeLine
+PRD-0901,2.3373493975903616,1.2324584634937754,83,OnePlus Smartphones V10,Electronics,Smartphones,1127.76,Budget,Al Futtaim Trading
+PRD-0902,2.392857142857143,1.5210796509871403,84,JBL Laptops V19,Electronics,Laptops,2528.07,Mid-Range,MegaSource
+PRD-0903,2.5,1.5548784707569687,86,Bose Tablets V3,Electronics,Tablets,1786.35,Mid-Range,Falcon Traders
+PRD-0904,2.761904761904762,2.0804253945156805,84,OnePlus Headphones V18,Electronics,Headphones,1496.63,Mid-Range,PrimeLine
+PRD-0905,2.533333333333333,1.4173951492117536,75,Lenovo Cameras V16,Electronics,Cameras,1299.0,Mid-Range,GCC Distributors
+PRD-0906,2.3734939759036147,1.2563093779049994,83,Bose Smart Watches V4,Electronics,Smart Watches,3087.73,Premium,NovaTrade
+PRD-0907,2.5913978494623655,1.6500102709811089,93,Xiaomi Speakers V16,Electronics,Speakers,982.1,Budget,Falcon Traders
+PRD-0908,2.9885057471264367,1.8645671165027373,87,Sony Chargers & Cables V11,Electronics,Chargers & Cables,3988.11,Premium,Gulf Supply Co
+PRD-0909,3.1839080459770117,1.8895596609729923,87,Puma Men's Clothing V16,Fashion,Men's Clothing,222.29,Budget,Orient Wholesale
+PRD-0910,3.311111111111111,2.0148016571992104,90,H&M Women's Clothing V12,Fashion,Women's Clothing,1088.43,Mid-Range,PrimeLine
+PRD-0911,3.5,2.135140166221357,86,Tommy Hilfiger Shoes V9,Fashion,Shoes,232.45,Budget,NovaTrade
+PRD-0912,3.388888888888889,2.1551842093611513,90,Puma Bags V1,Fashion,Bags,391.34,Budget,Al Futtaim Trading
+PRD-0913,3.216494845360825,2.127335991150431,97,Aldo Accessories V5,Fashion,Accessories,1382.76,Premium,GCC Distributors
+PRD-0914,2.898876404494382,1.624002797664859,89,Adidas Jewellery V12,Fashion,Jewellery,1272.35,Premium,Al Futtaim Trading
+PRD-0915,2.7111111111111112,1.8435703296997683,90,Bosch Kitchen Appliances V10,Home Essentials,Kitchen Appliances,2291.15,Premium,Orient Wholesale
+PRD-0916,2.5569620253164556,1.474108469750689,79,IKEA Bedding V18,Home Essentials,Bedding,773.46,Mid-Range,Orient Wholesale
+PRD-0917,2.715909090909091,1.8191122227605596,88,KitchenAid Furniture V17,Home Essentials,Furniture,960.85,Mid-Range,PrimeLine
+PRD-0918,2.402173913043478,1.3672767721349193,92,Crate&Barrel Home Decor V6,Home Essentials,Home Decor,2807.57,Luxury,Falcon Traders
+PRD-0919,2.8333333333333335,1.7890788727307148,84,Philips Cleaning Supplies V5,Home Essentials,Cleaning Supplies,2739.56,Luxury,Atlas Logistics
+PRD-0920,3.1481481481481484,1.7685524526509746,81,Dyson Storage V13,Home Essentials,Storage,2314.66,Premium,Orient Wholesale
+PRD-0921,2.3506493506493507,1.2645597711855652,77,L'Oreal Skincare V9,Beauty,Skincare,160.22,Mid-Range,Falcon Traders
+PRD-0922,2.3333333333333335,1.4363366816533871,75,Maybelline Haircare V19,Beauty,Haircare,490.97,Luxury,PrimeLine
+PRD-0923,2.6867469879518073,1.7244844464175195,83,MAC Makeup V18,Beauty,Makeup,413.11,Premium,Direct Import
+PRD-0924,2.6625,1.6759184143762995,80,Estee Lauder Fragrances V7,Beauty,Fragrances,99.37,Budget,MegaSource
+PRD-0925,2.597560975609756,1.562364116343736,82,Nivea Personal Care V6,Beauty,Personal Care,274.38,Mid-Range,Falcon Traders
+PRD-0926,2.6987951807228914,1.5439491631893445,83,Almarai Beverages V7,Groceries,Beverages,177.89,Luxury,GCC Distributors
+PRD-0927,2.6714285714285713,1.6126441386779733,70,Nadec Snacks V8,Groceries,Snacks,35.11,Budget,GCC Distributors
+PRD-0928,2.1341463414634148,1.3218224897349744,82,Almarai Pantry Staples V19,Groceries,Pantry Staples,192.02,Luxury,Direct Import
+PRD-0929,2.5232558139534884,1.5920888549401455,86,Nestle Fresh Produce V19,Groceries,Fresh Produce,153.66,Premium,GCC Distributors
+PRD-0930,2.5526315789473686,1.5439752747770306,76,Nadec Dairy V19,Groceries,Dairy,151.36,Premium,Direct Import
+PRD-0931,2.5180722891566263,1.434432375057461,83,Sony Smartphones V5,Electronics,Smartphones,1382.49,Mid-Range,Falcon Traders
+PRD-0932,2.630952380952381,1.670291525703712,84,Xiaomi Laptops V15,Electronics,Laptops,393.07,Budget,NovaTrade
+PRD-0933,2.5542168674698793,1.4077573589448,83,OnePlus Tablets V7,Electronics,Tablets,2268.02,Mid-Range,NovaTrade
+PRD-0934,2.5866666666666664,1.5254005529194117,75,Huawei Headphones V6,Electronics,Headphones,2235.44,Mid-Range,GCC Distributors
+PRD-0935,2.3950617283950617,1.4113735538977534,81,HP Cameras V6,Electronics,Cameras,53.7,Budget,MegaSource
+PRD-0936,2.4878048780487805,1.6043451988312702,82,HP Smart Watches V19,Electronics,Smart Watches,4763.71,Luxury,PrimeLine
+PRD-0937,2.725,1.6146089388196936,80,Lenovo Speakers V9,Electronics,Speakers,789.71,Budget,Gulf Supply Co
+PRD-0938,2.6951219512195124,1.8505189421658628,82,Apple Chargers & Cables V2,Electronics,Chargers & Cables,4272.98,Luxury,Al Futtaim Trading
+PRD-0939,3.5,1.9999999999999998,88,Levi's Men's Clothing V19,Fashion,Men's Clothing,782.65,Mid-Range,Al Futtaim Trading
+PRD-0940,3.1630434782608696,2.0015223541975753,92,H&M Women's Clothing V3,Fashion,Women's Clothing,1932.7,Luxury,Orient Wholesale
+PRD-0941,3.168539325842697,1.9784977947938394,89,Adidas Shoes V16,Fashion,Shoes,1560.34,Premium,Atlas Logistics
+PRD-0942,3.0,1.8003831009940154,88,Nike Bags V14,Fashion,Bags,1080.62,Mid-Range,Al Futtaim Trading
+PRD-0943,3.3636363636363638,2.029562085045267,88,Levi's Accessories V6,Fashion,Accessories,111.87,Budget,Al Futtaim Trading
+PRD-0944,2.9555555555555557,1.7668044607417306,90,Ralph Lauren Jewellery V16,Fashion,Jewellery,318.82,Budget,NovaTrade
+PRD-0945,2.8372093023255816,1.629582877817865,86,Bosch Kitchen Appliances V10,Home Essentials,Kitchen Appliances,1875.19,Premium,MegaSource
+PRD-0946,2.723684210526316,1.7708655827816808,76,KitchenAid Bedding V17,Home Essentials,Bedding,2320.07,Premium,Atlas Logistics
+PRD-0947,3.127906976744186,2.107669533355053,86,Philips Furniture V5,Home Essentials,Furniture,2810.75,Luxury,Orient Wholesale
+PRD-0948,2.8641975308641974,1.5949379801402397,81,Bosch Home Decor V2,Home Essentials,Home Decor,2857.74,Luxury,Atlas Logistics
+PRD-0949,3.0823529411764707,1.8848504090313822,85,KitchenAid Cleaning Supplies V11,Home Essentials,Cleaning Supplies,1735.86,Mid-Range,PrimeLine
+PRD-0950,2.5,1.4398033573600146,90,IKEA Storage V2,Home Essentials,Storage,61.76,Budget,PrimeLine
+PRD-0951,2.5476190476190474,1.6891201238768752,84,Dove Skincare V2,Beauty,Skincare,413.99,Premium,Orient Wholesale
+PRD-0952,2.506849315068493,1.5195328930595091,73,Nivea Haircare V19,Beauty,Haircare,171.87,Mid-Range,Direct Import
+PRD-0953,2.945945945945946,1.5160501301204177,74,MAC Makeup V7,Beauty,Makeup,312.36,Premium,Orient Wholesale
+PRD-0954,2.8850574712643677,1.7415930114664795,87,Nivea Fragrances V8,Beauty,Fragrances,411.64,Premium,MegaSource
+PRD-0955,2.6,1.5675276256394517,85,L'Oreal Personal Care V13,Beauty,Personal Care,79.25,Budget,Falcon Traders
+PRD-0956,2.7866666666666666,1.6949315009146515,75,Americana Beverages V16,Groceries,Beverages,192.8,Luxury,Orient Wholesale
+PRD-0957,2.4698795180722892,1.5798838286837267,83,Al Rawabi Snacks V15,Groceries,Snacks,145.4,Premium,Gulf Supply Co
+PRD-0958,2.5945945945945947,1.6545406093280355,74,Almarai Pantry Staples V10,Groceries,Pantry Staples,129.64,Premium,Atlas Logistics
+PRD-0959,2.275,1.3777159597764648,80,Nadec Fresh Produce V18,Groceries,Fresh Produce,29.73,Budget,PrimeLine
+PRD-0960,2.5972222222222223,1.400801804824875,72,Lacnor Dairy V17,Groceries,Dairy,25.63,Budget,PrimeLine
+PRD-0961,2.6153846153846154,1.5309005009001544,78,Bose Smartphones V7,Electronics,Smartphones,1839.36,Mid-Range,Atlas Logistics
+PRD-0962,2.5813953488372094,1.5527214535932388,86,Apple Laptops V1,Electronics,Laptops,2477.05,Mid-Range,MegaSource
+PRD-0963,2.5531914893617023,1.3489703064444105,94,Samsung Tablets V4,Electronics,Tablets,4592.97,Luxury,Falcon Traders
+PRD-0964,2.8117647058823527,1.7694101630006456,85,Huawei Headphones V17,Electronics,Headphones,3877.18,Premium,PrimeLine
+PRD-0965,2.802325581395349,1.794237622415391,86,Sony Cameras V11,Electronics,Cameras,2743.34,Mid-Range,Gulf Supply Co
+PRD-0966,2.576923076923077,1.6788928848146683,78,Samsung Smart Watches V2,Electronics,Smart Watches,962.95,Budget,Orient Wholesale
+PRD-0967,2.3544303797468356,1.3684913524130655,79,Xiaomi Speakers V5,Electronics,Speakers,3336.96,Premium,MegaSource
+PRD-0968,2.8333333333333335,1.646851909590298,78,Apple Chargers & Cables V14,Electronics,Chargers & Cables,2937.96,Mid-Range,Falcon Traders
+PRD-0969,3.2666666666666666,1.8469531545375426,90,Levi's Men's Clothing V17,Fashion,Men's Clothing,391.62,Budget,Atlas Logistics
+PRD-0970,3.2988505747126435,1.923628732543853,87,Adidas Women's Clothing V18,Fashion,Women's Clothing,191.42,Budget,GCC Distributors
+PRD-0971,3.011111111111111,1.6726111218820991,90,Puma Shoes V19,Fashion,Shoes,1413.73,Premium,Direct Import
+PRD-0972,3.4946236559139785,2.0356798667445473,93,Nike Bags V4,Fashion,Bags,785.27,Mid-Range,PrimeLine
+PRD-0973,3.5789473684210527,2.257747641366073,95,Nike Accessories V11,Fashion,Accessories,327.99,Budget,Falcon Traders
+PRD-0974,3.159090909090909,1.7079016071444284,88,H&M Jewellery V18,Fashion,Jewellery,1252.5,Premium,MegaSource
+PRD-0975,2.8095238095238093,1.7526310031382009,84,KitchenAid Kitchen Appliances V14,Home Essentials,Kitchen Appliances,2551.4,Premium,MegaSource
+PRD-0976,2.761904761904762,1.7189170562427123,84,Philips Bedding V12,Home Essentials,Bedding,1882.77,Premium,Al Futtaim Trading
+PRD-0977,2.8764044943820224,2.087953678077594,89,Bosch Furniture V15,Home Essentials,Furniture,2179.87,Premium,Al Futtaim Trading
+PRD-0978,2.8777777777777778,1.8287822299126937,90,Crate&Barrel Home Decor V18,Home Essentials,Home Decor,2511.52,Premium,PrimeLine
+PRD-0979,2.865168539325843,1.7463664305946993,89,Bosch Cleaning Supplies V18,Home Essentials,Cleaning Supplies,2668.46,Luxury,NovaTrade
+PRD-0980,2.3529411764705883,1.4032774761500406,85,Crate&Barrel Storage V2,Home Essentials,Storage,1885.01,Premium,MegaSource
+PRD-0981,2.5795454545454546,1.5441516728335767,88,Nivea Skincare V17,Beauty,Skincare,19.86,Budget,PrimeLine
+PRD-0982,2.541176470588235,1.5472936524974252,85,L'Oreal Haircare V6,Beauty,Haircare,22.61,Budget,GCC Distributors
+PRD-0983,2.4555555555555557,1.5372608874894151,90,Estee Lauder Makeup V10,Beauty,Makeup,353.25,Premium,GCC Distributors
+PRD-0984,2.5238095238095237,1.6462896616418046,84,Maybelline Fragrances V13,Beauty,Fragrances,397.64,Premium,Direct Import
+PRD-0985,2.5952380952380953,1.5376327261277247,84,Estee Lauder Personal Care V7,Beauty,Personal Care,133.11,Budget,Falcon Traders
+PRD-0986,2.524390243902439,1.5809483773215036,82,Almarai Beverages V7,Groceries,Beverages,157.21,Premium,PrimeLine
+PRD-0987,2.630434782608696,1.5314820180218012,92,Al Ain Snacks V5,Groceries,Snacks,14.21,Budget,Al Futtaim Trading
+PRD-0988,2.5783132530120483,1.739922075124384,83,Al Ain Pantry Staples V16,Groceries,Pantry Staples,39.03,Budget,Atlas Logistics
+PRD-0989,2.641025641025641,1.494356126597751,78,Nestle Fresh Produce V9,Groceries,Fresh Produce,81.19,Mid-Range,Al Futtaim Trading
+PRD-0990,3.076923076923077,1.8359273870797208,78,Nadec Dairy V14,Groceries,Dairy,37.99,Budget,Orient Wholesale
+PRD-0991,2.4675324675324677,1.4288789826147996,77,Sony Smartphones V15,Electronics,Smartphones,4464.77,Luxury,NovaTrade
+PRD-0992,2.4555555555555557,1.439109517981196,90,Huawei Laptops V9,Electronics,Laptops,2391.3,Mid-Range,GCC Distributors
+PRD-0993,2.6233766233766236,1.395848742361294,77,OnePlus Tablets V9,Electronics,Tablets,4519.99,Luxury,GCC Distributors
+PRD-0994,2.2976190476190474,1.3951703433135796,84,Samsung Headphones V5,Electronics,Headphones,4185.92,Premium,MegaSource
+PRD-0995,2.7738095238095237,1.8906949731127936,84,Xiaomi Cameras V1,Electronics,Cameras,3053.62,Premium,Gulf Supply Co
+PRD-0996,2.75,1.6492057233930184,84,Samsung Smart Watches V8,Electronics,Smart Watches,2249.98,Mid-Range,Orient Wholesale
+PRD-0997,2.4054054054054053,1.3540291868621188,74,Huawei Speakers V14,Electronics,Speakers,2288.46,Mid-Range,Atlas Logistics
+PRD-0998,2.54320987654321,1.5333735904538184,81,Apple Chargers & Cables V7,Electronics,Chargers & Cables,1591.99,Mid-Range,Al Futtaim Trading
+PRD-0999,3.1294117647058823,2.108871483892328,85,Zara Men's Clothing V15,Fashion,Men's Clothing,352.32,Budget,NovaTrade
+PRD-1000,3.1758241758241756,1.6639538361211732,91,Zara Women's Clothing V9,Fashion,Women's Clothing,1062.78,Mid-Range,NovaTrade

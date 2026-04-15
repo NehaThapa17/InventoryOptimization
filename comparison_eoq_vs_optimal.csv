@@ -1,0 +1,8 @@
+Metric,EOQ_Baseline,SLSQP_Optimal
+Total Annual Cost (AED),"2,272,013","6,755,968"
+Ordering Cost (AED),"1,061,678","6,432,071"
+Cycle Holding Cost (AED),"1,210,334","175,241"
+Safety Stock Cost (AED),"161,735","148,656"
+Average Order Qty (units),15,2
+Budget Used (AED),"9,087,598","1,500,000"
+Constraints Satisfied,NO,YES
